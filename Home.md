@@ -1,4 +1,4 @@
-# 🌟 Welcome to the Moviles-Grup-45 Wiki 🌟  
+# 🌟 Welcome to the Mobile App Development team 45 Wiki 🌟  
 
 Hello! This is the dedicated space for documenting and collaborating on our **Mobile App Development** project. Here you’ll find everything you need to understand our project. 🚀  
 
