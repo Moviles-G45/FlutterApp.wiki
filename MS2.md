@@ -9,6 +9,8 @@
 - **Problem 3: Clothes in Bogota (Reuse):** The fashion industry is one of the most polluting industries in the world, most of the clothes people use end up in landfills which can be really contaminating.
 Many times, the disposed items are still in good conditions, and can be used more times. Giving them to the right people or institutions to be reused can help reduce the contamination problem.
 
+- **Problem 4: University marketplace/ bartering app:** In the university communities there is usually a waste of resources, (i.e.) the academic materials required for the courses. Since frequently, these are bought for a class and once the course is over, they are never used again and instead they are kept and forgotten or thrown away. Additionally, it is sometimes hard to find these resources and buying them brand-new can be very expensive and many students are willing to use secondhand materials provided by their peers.
+
 ---
 
 ## 2️⃣ **Interview Structure**  
