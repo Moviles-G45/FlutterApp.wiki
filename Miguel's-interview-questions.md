@@ -22,6 +22,4 @@
 - ¿Qué funcionalidades te gustaría que tuviera una aplicación de este tipo?
 - ¿Cómo prefieres recibir notificaciones sobre oportunidades para donar ropa (email, notificaciones en la app, redes sociales)?
 - ¿Estarías interesado en recibir incentivos (descuentos, puntos, reconocimientos) por donar ropa a través de la app?
-
-## Barriers and Motivation
 - Usaría una aplicación que lo conectara con fundaciones que reciclen o donen su ropa? Por que?
