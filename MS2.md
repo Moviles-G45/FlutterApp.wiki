@@ -18,6 +18,8 @@ Many times, the disposed items are still in good conditions, and can be used mor
 
 - [Santiago's-Interview-questions](https://github.com/gaviotica911/moviles-grupo-45/wiki/Santiago%C2%B4s-interview-questions)
 
+- [Miguel's-Interview-questions](https://github.com/gaviotica911/moviles-grupo-45/wiki/Miguel's-interview-questions)
+
 ---
 
 ## 3️⃣ **Interview Summary**  
