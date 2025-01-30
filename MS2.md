@@ -30,18 +30,16 @@ Many times, the disposed items are still in good conditions, and can be used mor
 ---
 
 ## 4️⃣ **Identified Situations**  
-[Describe 4 complete situations for each interview using the "What," "How," and "Why" methodology.]  
+#### Gabriela'a Interview:
 
-#### Example Format:  
-- **Situation 1:**  
-  - What:  
-  - How:  
-  - Why:  
-- **Situation 2:**  
-  - What:  
-  - How:  
-  - Why:  
-- …  
+| Situation | What?                                                                                      | How?                                                                                          | Why?                                                                                                       | Who?                                                                                                      |
+|-----------|---------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|
+| 1         | A young woman is checking her bank app on her phone, scrolling through her recent transactions. | She appears frustrated, sighing as she realizes she overspent on entertainment this month. She taps on multiple categories in the app, trying to figure out where most of her money went. | She is trying to understand her financial status after noticing a lower balance than expected. She’s likely trying to prevent further overspending and regain control of her budget. | A 21-year-old university student who manages her own finances but often struggles to stick to a budget due to impulsive spending on small luxuries. |
+| 2         | A young adult girl is sitting at her desk, reading an article about personal finance on her tablet. | She looks thoughtful and takes notes on ways to improve her savings. She nods occasionally, showing agreement with the advice provided. | She might be seeking better ways to build a traveling fund or optimize her financial planning, likely motivated by recent unexpected expenses. | A 19-year-old mother of two who has some savings but struggles to maintain them due to family responsibilities. |
+| 3         | A young man is at a coffee shop writing in an agenda some accounts, doing his monthly budget, based on his handwritten reports of his last monthly expenses. He gets frustrated because the coffee spilled in the agenda. | He seems focused, occasionally pausing to check his bank account on his phone. He organizes expenses into different categories but looks confused at times due to the lack of order. | He’s likely attempting to establish a budgeting system but is unsure how to properly allocate his income and categorize recurring expenses. He is tired of doing math calculations manually. | A 23-year-old recent graduate who just started working and wants to develop responsible financial habits but lacks prior experience. |
+| 4         | A woman is trying to set up a financial calendar to manage her debt payments but is struggling because she does not have a reliable system to track her expenses. | She looks concerned, tapping through her phone, trying to calculate how much she has left for the month. She mutters about how hard it is to keep up with payments and wishes her app could notify her when she exceeds her monthly budget. | She needs to save money at the end of each month to pay her debts but often overspends due to lack of timely notifications. This creates difficulties in setting aside funds for her financial obligations. | A 27-year-old working professional with student loans and other debt, who relies on mobile banking and apps but needs better tools to manage spending and meet payment deadlines consistently. |
+
+
 
 ---
 
