@@ -1,4 +1,4 @@
-## Perfil del Usuario
+## User's background
 - ¿Con qué frecuencia compras ropa nueva?
 - ¿Sueles donar, revender o desechar la ropa que ya no usas?
 - ¿Cuáles son las razones principales por las que te deshaces de tu ropa?
