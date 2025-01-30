@@ -14,17 +14,7 @@ Many times, the disposed items are still in good conditions, and can be used mor
 ---
 
 ## 2️⃣ **Interview Structure**  
-### Purpose and Questions  
-[Include the interview structure used for each interview, listing all the questions and their purposes. Use a clear format for each team member’s interview.]  
-
-#### Example Format:  
-- **Interviewer:** [Team member's name]  
-- **Interviewee:** [Name or description of the participant]  
-- **Purpose of Questions:**  
-  - Question 1: [Purpose]  
-  - Question 2: [Purpose]  
-  - …  
-
+- [Gabriela's-Interview-questions](https://github.com/gaviotica911/moviles-grupo-45/wiki/Gabriela's-Interview-questions)
 ### Evidence  
 [Provide evidence for each interview. Include links to relevant audio files, transcripts, or screenshots as needed.]  
 
