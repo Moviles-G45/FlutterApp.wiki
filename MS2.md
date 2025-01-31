@@ -14,11 +14,13 @@ Many times, the disposed items are still in good conditions, and can be used mor
 ---
 
 ## 2️⃣ **Interview Structure**  
-- [Gabriela's-Interview-questions](https://github.com/gaviotica911/moviles-grupo-45/wiki/Gabriela's-Interview-questions)
+- [Gabriela's Interview Questions](https://github.com/gaviotica911/moviles-grupo-45/wiki/Gabriela's-Interview-questions)
 
-- [Santiago's-Interview-questions](https://github.com/gaviotica911/moviles-grupo-45/wiki/Santiago%C2%B4s-interview-questions)
+- [Santiago's Interview Questions](https://github.com/gaviotica911/moviles-grupo-45/wiki/Santiago%C2%B4s-interview-questions)
 
-- [Miguel's-Interview-questions](https://github.com/gaviotica911/moviles-grupo-45/wiki/Miguel's-interview-questions)
+- [Miguel's Interview Questions](https://github.com/gaviotica911/moviles-grupo-45/wiki/Miguel's-interview-questions)
+
+- [Julian's Interview Questions](https://github.com/gaviotica911/moviles-grupo-45/wiki/Julian's-Interview-Questions)
 
 ---
 
