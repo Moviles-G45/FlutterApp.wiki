@@ -77,7 +77,8 @@ Many times, the disposed items are still in good conditions, and can be used mor
 ---
 
 ## 5️⃣ **Journey Maps**  
-[Provide at least 2 journey maps, including images, photos, sketches, or other visuals. Ensure these reflect the data collected during the interviews.]  
+![Ivory Pastel Orange Modern Gradient Customer Journey Map Graph](https://github.com/user-attachments/assets/d5a96f5a-1bd8-44ec-8409-8b64dca29abc)
+
 ![image](https://github.com/user-attachments/assets/6c8af4b7-3a97-4501-b044-12b25dff696f)
 
 ---
