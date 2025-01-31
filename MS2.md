@@ -24,6 +24,7 @@ Many times, the disposed items are still in good conditions, and can be used mor
 
 - [Juan Obando Interview Questions](https://github.com/gaviotica911/moviles-grupo-45/wiki/Juan-Obando-interview-questions)
 
+- [Juan Castillo Interview Questions](https://github.com/gaviotica911/moviles-grupo-45/wiki/Juan%C2%B4s-interview-questions)
 ---
 
 ## 3️⃣ **Interview Summary**  
