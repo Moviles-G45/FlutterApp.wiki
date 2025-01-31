@@ -78,6 +78,7 @@ Many times, the disposed items are still in good conditions, and can be used mor
 
 ## 5️⃣ **Journey Maps**  
 [Provide at least 2 journey maps, including images, photos, sketches, or other visuals. Ensure these reflect the data collected during the interviews.]  
+![image](https://github.com/user-attachments/assets/6c8af4b7-3a97-4501-b044-12b25dff696f)
 
 ---
 
