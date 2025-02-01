@@ -116,7 +116,3 @@ To dive deeper into the details of our brainstorming and analysis, feel free to 
 - **Prototype Video:** [link](https://youtu.be/kcTeGpAUEP8)
 - **Description:** [Detail the brainstorming process and the final blueprint solution.](https://www.canva.com/design/DAGd05Tqg7o/asnrxo84-AdViNuMTFYifw/edit?utm_content=DAGd05Tqg7o&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton ) 
 
----
-
-## 📂 **Evidence of Team Contributions**  
-[Provide evidence that all team members contributed, such as screenshots, timestamps, or other verifiable documentation.]  
