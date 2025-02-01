@@ -108,6 +108,8 @@ To organize our ideas, we conducted a **SWOT analysis** for each proposal, asses
 
 Once we shortlisted our top ideas, we engaged in **group discussions** to refine each concept, considering the balance between **impact and feasibility**. We also explored **design thinking principles**, emphasizing **user needs, motivation, and behaviors** to ensure that our final choice would address a real problem effectively. After evaluating all aspects, we selected a **solution that aligns with our technical skills, timeline, and potential for innovation**, ensuring that our project remains both achievable and meaningful. 🚀
 
+To dive deeper into the details of our brainstorming and analysis, feel free to check out our [SWOT Analysis Board](https://www.canva.com/design/DAGdzkjeJsc/ZSJCTljLHp7r0m1BjUnxjA/view?utm_content=DAGdzkjeJsc&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h7b9be4afd8).
+
 ---
 
 ## 7️⃣ **Prototype Video and Description**  
