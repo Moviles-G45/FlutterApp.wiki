@@ -93,16 +93,11 @@ Many times, the disposed items are still in good conditions, and can be used mor
 ---
 
 ## 6️⃣ **Brainstorming Process**  
-[Describe the brainstorming process followed (C2) and the solution(s) derived. Ensure these are linked to the situations, journey maps, and interviews detailed earlier.]  
+Our brainstorming process began by identifying pressing issues that could be addressed through a mobile app, considering feasibility within a **four-month development timeframe** and our **experience in software engineering but lack of prior mobile development**. We focused on problems that were both relevant to our context as university students in Colombia and impactful for a broader audience.  
 
-### Example Format:  
-- **Procedure:**  
-  - Step 1: [Description]  
-  - Step 2: [Description]  
-  - …  
-- **Solutions:**  
-  - Solution 1: [Description]  
-  - Solution 2: [Description]  
+To organize our ideas, we conducted a **SWOT analysis** for each proposal, assessing **strengths, weaknesses, opportunities, and threats** to determine viability. Among the initial ideas, we explored solutions for **student financial management and sustainable fashion (clothing reuse)**—because they were the ones we had already conducted detailed journey maps for, based on interviews we had previously conducted.. Each team member contributed insights based on personal experiences and research, highlighting potential challenges such as **technical complexity, user adoption barriers, and regulatory constraints**.  
+
+Once we shortlisted our top ideas, we engaged in **group discussions** to refine each concept, considering the balance between **impact and feasibility**. We also explored **design thinking principles**, emphasizing **user needs, motivation, and behaviors** to ensure that our final choice would address a real problem effectively. After evaluating all aspects, we selected a **solution that aligns with our technical skills, timeline, and potential for innovation**, ensuring that our project remains both achievable and meaningful. 🚀
 
 ---
 
