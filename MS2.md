@@ -74,8 +74,17 @@ Many times, the disposed items are still in good conditions, and can be used mor
 | 2         | Drivers must wait long periods to enter the parking lot due to high demand and lack of entry control. | The entrance gets congested because there is no efficient system to manage vehicle flow and quickly assign spaces. | An automated system or a reservation system could significantly reduce wait times and improve the user experience.| A DISC teacher that have a class in 10 minutes. |
 | 3         | Some parking spaces remain empty while other areas are completely full, resulting in inefficient space allocation.| There is no system that optimizes space usage based on demand at different times of the day. | If there were an allocation algorithm or a more dynamic rotation system, parking lot occupancy could be maximized.| A 22-year-old student who is late 20 minutes for her class, because of the traffic and the line in the parking lot |
 | 4         | Most users do not consider other transportation options, increasing vehicle congestion and parking demand.| There are no effective incentives or campaigns to promote the use of public transportation, bicycles, or carpooling.| SIf mobility alternatives were promoted with clear benefits for users, dependency on the parking lot could be reduced. | A 27-year-old graduated student that want to visit a professor for a tesis he want to do. |
----
 
+
+#### Julian's Interview
+| **Situation** | **What?** | **How?** | **Why?** | **Who?** |
+|--------------|----------|----------|----------|----------|
+| 1 | He is browsing through books and notebooks at a second-hand store. He carefully examines their condition before deciding. | He looks thoughtful, flipping through the pages and checking for any damage. He seems slightly concerned about the quality but also satisfied with the price. | New books are too expensive, and he needs materials for his studies. He prefers affordable options that still serve their purpose. | A university student, wearing casual clothing, carrying a backpack. He seems budget-conscious and practical. |
+| 2 | He is sorting through a pile of old notebooks and textbooks, setting some aside while keeping others. | He looks hesitant, flipping through notes before placing them in different stacks. He occasionally checks if he still needs them. | He wants to declutter but is unsure if he might need these materials in the future. He also considers donating them to others. | A university student, organized and practical, possibly sentimental about his past studies. |
+| 3 | He is scrolling through listings on his phone, reading descriptions and checking seller profiles. | He looks skeptical and cautious. He double-checks the seller’s profile and messages them to ask questions. | He is worried about scams or receiving low-quality products, as social media marketplaces lack guarantees. | A tech-savvy university student, careful and analytical, likely aware of online fraud risks. |
+| 4 | He is reading about the app, looking at its features and reviews. | He seems curious but slightly doubtful, questioning how reliable and safe the platform is. | He wants a trustworthy way to buy and sell items, but he is unsure if the app will be better than existing methods. He needs a secure and easy-to-use solution. | A student who values efficiency and security, possibly hesitant about new platforms. |
+
+---
 ## 5️⃣ **Journey Maps**  
 ![Ivory Pastel Orange Modern Gradient Customer Journey Map Graph](https://github.com/user-attachments/assets/d5a96f5a-1bd8-44ec-8409-8b64dca29abc)
 
