@@ -14,3 +14,8 @@ Hello! This is the dedicated space for documenting and collaborating on our **Mo
 
 ---
 
+## 🚀 **First Sprint**  
+We are currently in **Sprint 1**, focusing on user research and validation through **Design Thinking** methodologies. The main goal of this sprint is to define the **problem space** and gather insights from potential users to refine our app idea.  
+
+### 🔗 [**Microsprint 2: User Research & Interviews**](https://github.com/gaviotica911/moviles-grupo-45/wiki/MS2)  
+  
