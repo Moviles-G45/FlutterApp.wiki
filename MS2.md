@@ -84,6 +84,15 @@ Many times, the disposed items are still in good conditions, and can be used mor
 | 3 | He is scrolling through listings on his phone, reading descriptions and checking seller profiles. | He looks skeptical and cautious. He double-checks the seller’s profile and messages them to ask questions. | He is worried about scams or receiving low-quality products, as social media marketplaces lack guarantees. | A tech-savvy university student, careful and analytical, likely aware of online fraud risks. |
 | 4 | He is reading about the app, looking at its features and reviews. | He seems curious but slightly doubtful, questioning how reliable and safe the platform is. | He wants a trustworthy way to buy and sell items, but he is unsure if the app will be better than existing methods. He needs a secure and easy-to-use solution. | A student who values efficiency and security, possibly hesitant about new platforms. |
 
+#### **Juan David's Interview**  
+| **Situation** | **What?** | **How?** | **Why?** | **Who?** |  
+|--------------|----------|----------|----------|----------|  
+| 1 | A student does not know how to report an emergency on campus. | He has never needed to report an emergency and has not received clear information on the procedure. | If students do not know how to act in an emergency, response time may be delayed, increasing risk. | A university student who has never encountered an emergency and is unaware of the protocols. |  
+| 2 | A student believes an emergency app should be easy to use. | The app should automate emergency protocols for users. | In an emergency, quick response time is crucial, and a complicated app could be ineffective. | A student who values ease of use during high-stress situations. |  
+| 3 | A student describes what information should be included in an emergency report. | The app should request location, reporter's name, affected person's name, and a brief description of the event. | Structured and clear information enables security teams to respond quickly and efficiently. | A student looking for an easy and precise way to report an emergency. |  
+| 4 | Students may not use an app in an emergency. | In stressful situations, they seek immediate help from nearby people rather than opening an app. | In critical moments, instinctive reactions take over, and people may not remember they have an app available. | A student who acknowledges that calling for help directly is their first instinct in an emergency. |  
+| 5 | Students are not used to using apps for emergencies. | They prefer calling emergency services or asking people around them for help. | Cultural habits prioritize direct human contact over digital tools during emergencies. | A student who believes phone calls are the fastest and most effective emergency response method. |  
+
 ---
 ## 5️⃣ **Journey Maps**  
 ![Ivory Pastel Orange Modern Gradient Customer Journey Map Graph](https://github.com/user-attachments/assets/d5a96f5a-1bd8-44ec-8409-8b64dca29abc)
