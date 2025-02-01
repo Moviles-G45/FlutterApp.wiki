@@ -113,7 +113,7 @@ To dive deeper into the details of our brainstorming and analysis, feel free to 
 ---
 
 ## 7️⃣ **Prototype Video and Description**  
-- **Prototype Video:** [Link to the video]  
+- **Prototype Video:** [https://youtu.be/kcTeGpAUEP8]  
 - **Description:** [Detail the brainstorming process and the final blueprint solution.]  
 
 ---
