@@ -1,0 +1,74 @@
+# 📦 MS3 Deliverables   – Defining a Solution
+
+
+---
+
+## Table of Contents
+1. [Brainstorming Process](#brainstorming-process)
+2. [Problem Description and Decision](#problem-description-and-decision)
+3. [Solution Description](#solution-description)
+4. [XY Empathy Maps](#xy-empathy-maps)
+5. [YX Personas](#yx-personas)
+
+---
+
+## 1. Brainstorming Process (1 point)
+
+- **Process Explanation:** Describe your brainstorming process, including techniques used.
+- **Ideas List:** List the ideas generated during the process.
+- **Evidence:** Attach screenshots or other visual evidence of the brainstorming session.
+
+---
+
+## 2. Problem Description and Decision (1 point)
+
+- **Problem Description:** Clearly describe the selected problem.
+- **Decision Process:** Explain the method used to select this problem.  
+  *(Include strategies like convergence and divergence and reference concepts from class.)*
+
+---
+
+## 3. Solution Description (3 points)
+
+- **General Solution Overview:** Provide a detailed yet concise explanation of how the selected problem will be solved.
+
+---
+
+## 4. XY Empathy Maps (2 points)
+
+### Empathy Map Requirements:
+- **Groups of 5 or 6 members:** At least 5 empathy maps.
+- **Groups of 4 members:** At least 4 empathy maps.
+- **Groups of 3 members:** At least 3 empathy maps.
+
+For each map:
+- **Template Application:** Use the empathy map template provided by the course.
+- **User Profile:** Relate each answer to a prospective user.
+
+*(Insert empathy maps here.)*
+
+---
+
+## 5. YX Personas (3 points)
+
+### Persona Requirements:
+- **Groups of 6 members:** At least 3 personas.
+- **Groups of 5, 4, or 3 members:** At least 2 personas.
+
+For each persona:
+- **Template Application:** Use the persona template provided by the course.
+- **Detailed Description:** Describe each persona according to guidelines from the C2 workshop.
+
+*(Insert persona descriptions here.)*
+
+---
+
+## Notes
+
+- Ensure consistency in formatting and section structure.
+- Use clear images (avoid pixelation or unreadable visuals).
+- Submit the deliverable as a markdown page in your GitHub wiki.
+- Any edits after the deadline (February 8th, 5:00 AM, GMT-5) will result in a grade of 0.
+- Reach out to TAs or professors during their weekly office hours if you have questions.
+
+**Good luck!**
