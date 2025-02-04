@@ -13,7 +13,7 @@
 ---
 
 ## 1. Brainstorming Process (1 point)
-
+- [**Brain storming continuation**](https://www.canva.com/design/DAGeGgycJDM/0ytBgxMQeWa1nVfVxIiL9Q/view?utm_content=DAGeGgycJDM&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hb44f089b80)
 - **Process Explanation:** Describe your brainstorming process, including techniques used.
 - **Ideas List:** List the ideas generated during the process.
 - **Evidence:** Attach screenshots or other visual evidence of the brainstorming session.
