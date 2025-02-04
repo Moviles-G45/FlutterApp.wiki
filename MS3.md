@@ -22,7 +22,8 @@
 
 ## 2. Problem Description and Decision (1 point)
 
-- **Problem Description:** Clearly describe the selected problem.
+- **Problem Description:** Many young adults and university students struggle with managing their finances due to a lack of financial education, inexperience with independent money management, and difficulty tracking expenses. Without proper budgeting tools, they may overspend, accumulate debt, and fail to save for emergencies. This lack of financial discipline can lead to long-term financial instability, making it crucial to provide accessible solutions that help them develop responsible financial habits early on.
+
 - **Decision Process:** Explain the method used to select this problem.  
   *(Include strategies like convergence and divergence and reference concepts from class.)*
 
@@ -37,9 +38,17 @@
 ## 4. XY Empathy Maps (2 points)
 
 ### Empathy Map Requirements:
-- **Groups of 5 or 6 members:** At least 5 empathy maps.
-- **Groups of 4 members:** At least 4 empathy maps.
-- **Groups of 3 members:** At least 3 empathy maps.
+
+- **Empathy map 1**
+
+- **Empathy map 2**
+
+- **Empathy map 3**
+
+- **Empathy map 4**
+
+- **Empathy map 5**
+
 
 For each map:
 - **Template Application:** Use the empathy map template provided by the course.
@@ -59,7 +68,13 @@ For each persona:
 - **Template Application:** Use the persona template provided by the course.
 - **Detailed Description:** Describe each persona according to guidelines from the C2 workshop.
 
-*(Insert persona descriptions here.)*
+- **Persona 1**
+
+
+- **Persona 2**
+
+
+- **Persona 3**
 
 ---
 
