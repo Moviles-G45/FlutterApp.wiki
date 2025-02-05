@@ -41,6 +41,10 @@
 
 - **Empathy map 1**
 
+![Diagrama sin título drawio](https://github.com/user-attachments/assets/82faebbf-58f5-450f-a039-796b2c084830)
+
+
+
 - **Empathy map 2**
 
 - **Empathy map 3**
