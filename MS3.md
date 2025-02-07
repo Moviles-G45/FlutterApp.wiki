@@ -14,9 +14,20 @@
 
 ## 1. Brainstorming Process (1 point)
 - [**Brain storming continuation**](https://www.canva.com/design/DAGeGgycJDM/0ytBgxMQeWa1nVfVxIiL9Q/view?utm_content=DAGeGgycJDM&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hb44f089b80)
-- **Process Explanation:** Describe your brainstorming process, including techniques used.
-- **Ideas List:** List the ideas generated during the process.
-- **Evidence:** Attach screenshots or other visual evidence of the brainstorming session.
+### **Process Explanation**  
+We began by conducting a **SWOT analysis** to thoroughly assess the strengths, weaknesses, opportunities, and threats for both projects: the finance app and the sustainable fashion initiative. This helped us to identify key areas that could drive success or pose challenges.  
+
+After the SWOT analysis, we moved to a deeper prioritization stage using **four detailed categories**:  
+1. **The Rational Choice** (practical features users would expect),  
+2. **The Most Likely to Delight** (innovative, enjoyable features),  
+3. **The Darling** (key features that align with user goals),  
+4. **The Long Shot** (ambitious ideas with high risk but potential for great reward).  
+These categories allowed us to structure solutions based on both feasibility and potential impact on user satisfaction.
+
+---
+
+### **Ideas List**  
+The ideas generated in the four categories aim to balance practicality, innovation, and user engagement. **The Rational Choice** focuses on essential features like notifications for spending limits, simple budgeting tools, and savings goal boards to help users stay on track. **The Most Likely to Delight** includes gamified challenges and alerts for debt payments to make financial management more engaging and motivating. **The Darling** emphasizes core functionalities like personalized dashboards, expense tracking, and investment tips, aligning closely with users' financial needs. Finally, **The Long Shot** proposes ambitious ideas such as AI-powered financial assistants and robust bank API integrations to deliver highly personalized and automated financial solutions. Together, these ideas create a comprehensive strategy for both usability and long-term innovation.
 
 ---
 
