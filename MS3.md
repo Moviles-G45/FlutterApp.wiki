@@ -46,8 +46,7 @@
 
 
 - **Empathy map 2**
-![Empathy map](https://github.com/user-attachments/assets/66662a51-bf77-43a0-9217-dc70df9e9c53)
-
+![image](https://github.com/user-attachments/assets/99bafe47-d507-422d-a4dd-236d89ab5e7f)
 
 - **Empathy map 3**
 
