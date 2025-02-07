@@ -12,7 +12,7 @@
 
 ---
 
-## 1. Brainstorming Process (1 point)
+## 1. Brainstorming Process 
 - [**Brain storming continuation**](https://www.canva.com/design/DAGeGgycJDM/0ytBgxMQeWa1nVfVxIiL9Q/view?utm_content=DAGeGgycJDM&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hb44f089b80)
 ### **Process Explanation**  
 We began by conducting a **SWOT analysis** to thoroughly assess the strengths, weaknesses, opportunities, and threats for both projects: the finance app and the sustainable fashion initiative. This helped us to identify key areas that could drive success or pose challenges.  
@@ -31,22 +31,33 @@ The ideas generated in the four categories aim to balance practicality, innovati
 
 ---
 
-## 2. Problem Description and Decision (1 point)
+## 2. Problem Description and Decision 
 
-- **Problem Description:** Many young adults and university students struggle with managing their finances due to a lack of financial education, inexperience with independent money management, and difficulty tracking expenses. Without proper budgeting tools, they may overspend, accumulate debt, and fail to save for emergencies. This lack of financial discipline can lead to long-term financial instability, making it crucial to provide accessible solutions that help them develop responsible financial habits early on.
+### **Decision Process Explanation**  
 
-- **Decision Process:** Explain the method used to select this problem.  
-  *(Include strategies like convergence and divergence and reference concepts from class.)*
-
----
-
-## 3. Solution Description (3 points)
-
-- **General Solution Overview:** Provide a detailed yet concise explanation of how the selected problem will be solved.
+To select the problem and solution for the semester, we applied **divergence and convergence strategies** during brainstorming and decision-making phases. This process helped generate a wide range of ideas and then narrow them down to the most impactful solution.
 
 ---
 
-## 4. XY Empathy Maps (2 points)
+#### **Divergence Phase**  
+We started by generating as many ideas as possible related to young adults' financial challenges. During the brainstorming, we considered key pain points such as overspending, lack of savings, and poor financial planning. We identified potential solutions like personalized budgeting apps, financial literacy resources, gamified savings plans, and automated expense tracking through bank integration. 
+
+To ensure creativity, we avoided immediate judgment of ideas, encouraging broad exploration. Insights from interviews and observations were also considered during this phase, such as the importance of notifications for spending limits and frustration with manual expense tracking.
+
+---
+
+#### **Convergence Phase**  
+Next, we focused on evaluating and narrowing down the ideas. We categorized the solutions using a **SWOT analysis** to assess each idea’s strengths, weaknesses, opportunities, and threats. We then prioritized ideas based on feasibility, user impact, and alignment with the problem description. 
+
+Using a structured **four-category framework** (Rational Choice, Most Likely to Delight, Darling, and Long Shot), we further organized the ideas, explained in the last point:
+---
+
+#### **Final Decision**  
+Based on this process, we selected the idea of a **finance app tailored to young adults and university students**. The app focuses on helping users develop responsible financial habits through automated tracking, budget notifications, and goal-setting features. This idea aligns closely with the identified problem, providing both essential tools and engaging features to address financial instability among young people. By using the convergence-divergence framework, we ensured that the chosen solution is both practical and innovative, maximizing the potential for user impact.
+
+---
+
+## 3. XY Empathy Maps 
 
 ### Empathy Map Requirements:
 
@@ -62,24 +73,9 @@ The ideas generated in the four categories aim to balance practicality, innovati
 
 - **Empathy map 5**
 
-
-For each map:
-- **Template Application:** Use the empathy map template provided by the course.
-- **User Profile:** Relate each answer to a prospective user.
-
-*(Insert empathy maps here.)*
-
 ---
 
-## 5. YX Personas (3 points)
-
-### Persona Requirements:
-- **Groups of 6 members:** At least 3 personas.
-- **Groups of 5, 4, or 3 members:** At least 2 personas.
-
-For each persona:
-- **Template Application:** Use the persona template provided by the course.
-- **Detailed Description:** Describe each persona according to guidelines from the C2 workshop.
+## 4. YX Personas (3 points)
 
 - **Persona 1**
 
@@ -92,12 +88,3 @@ For each persona:
 
 ---
 
-## Notes
-
-- Ensure consistency in formatting and section structure.
-- Use clear images (avoid pixelation or unreadable visuals).
-- Submit the deliverable as a markdown page in your GitHub wiki.
-- Any edits after the deadline (February 8th, 5:00 AM, GMT-5) will result in a grade of 0.
-- Reach out to TAs or professors during their weekly office hours if you have questions.
-
-**Good luck!**
