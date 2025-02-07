@@ -82,8 +82,7 @@ Based on this process, we selected the idea of a **finance app tailored to young
 ![Diagrama sin título drawio](https://github.com/user-attachments/assets/82faebbf-58f5-450f-a039-796b2c084830)
 
 - **Persona 2**
-<img width="743" alt="image" src="https://github.com/user-attachments/assets/ae400661-8ff7-4bcd-9cef-e0cba1771869" />
-
+![Diagrama sin título drawio](https://github.com/user-attachments/assets/e9089760-bef4-4cb4-9604-9d7588dcaec8)
 
 - **Persona 3**
 
