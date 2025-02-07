@@ -41,10 +41,6 @@
 
 - **Empathy map 1**
 
-![Diagrama sin título drawio](https://github.com/user-attachments/assets/82faebbf-58f5-450f-a039-796b2c084830)
-
-
-
 - **Empathy map 2**
 
 ![image](https://github.com/user-attachments/assets/c3de223e-3f17-4307-8025-56e3d583cbaf)
@@ -76,6 +72,7 @@ For each persona:
 
 - **Persona 1**
 
+![Diagrama sin título drawio](https://github.com/user-attachments/assets/82faebbf-58f5-450f-a039-796b2c084830)
 
 - **Persona 2**
 
