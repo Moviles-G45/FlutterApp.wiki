@@ -47,8 +47,9 @@ To ensure creativity, we avoided immediate judgment of ideas, encouraging broad 
 ---
 
 #### **Convergence Phase**  
-Next, we focused on evaluating and narrowing down the ideas. We categorized the solutions using a **SWOT analysis** to assess each idea’s strengths, weaknesses, opportunities, and threats. We then prioritized ideas based on feasibility, user impact, and alignment with the problem description. 
-Using a structured four-category framework (Rational Choice, Most Likely to Delight, Darling, and Long Shot), we further organized the ideas, explained in the last point.
+Next, we focused on evaluating and narrowing down the ideas. We categorized the solutions using a **SWOT analysis** to assess each idea’s strengths, weaknesses, opportunities, and threats. We then prioritized ideas based on feasibility, user impact, and alignment with the problem description. Using a structured four-category framework (Rational Choice, Most Likely to Delight, Darling, and Long Shot), we further organized the ideas, explained in the last point.
+
+
 ---
 
 #### **Final Decision**  
