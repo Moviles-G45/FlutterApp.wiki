@@ -1,6 +1,6 @@
 # 📦 MS4 Report
 
-## 1️⃣  Problem and Solution Description (Mandatory)
+## 1️⃣  Problem and Solution Description
 
 **Problem Description:**  
 Many young adults and university students, struggle with managing their finances due to a lack of financial education and limited experience with independent money management. This often leads to poor budgeting, overspending, and difficulty saving for both short-term and long-term goals. Without tools to help track expenses and control spending, they face financial instability and increased anxiety, ultimately impacting their ability to meet essential and personal aspirations, such as traveling or building emergency savings.
@@ -10,7 +10,7 @@ The solution is a user-friendly finance app designed to support young adults in 
 
 ---
 
-## 2️⃣  Personas (1 Point)
+## 2️⃣  Personas 
 
 ### Persona: [Name of the Analytics Persona]
 - **Role:** *Describe the role of the persona.*
@@ -19,7 +19,7 @@ The solution is a user-friendly finance app designed to support young adults in 
 
 ---
 
-## 3️⃣ Problems-Alternative-Solutions (PAS) Diagram (2 Points)
+## 3️⃣ Problems-Alternative-Solutions (PAS) Diagram 
 
 ![PAS Diagram](path/to/image.png)
 
@@ -33,7 +33,7 @@ The solution is a user-friendly finance app designed to support young adults in 
 
 ---
 
-## 4️⃣  Context Canvas (3 Points)
+## 4️⃣  Context Canvas 
 
 ### Context Canvas for the Selected Problem
 
@@ -41,7 +41,7 @@ The solution is a user-friendly finance app designed to support young adults in 
 
 ---
 
-## 5️⃣ Business Questions (3 Points)
+## 5️⃣ Business Questions 
 
 You must provide **10 business questions**, with at least the following structure:
 
@@ -60,8 +60,7 @@ You must provide **10 business questions**, with at least the following structur
 
 ---
 
-## 6️⃣ VD Map (1 Point)
-
+## 6️⃣ VD Map 
 ![VD Map](path/to/image.png)
 
 - The map must include all **10 business questions**.
@@ -69,15 +68,3 @@ You must provide **10 business questions**, with at least the following structur
 
 ---
 
-## Notes
-
-- Ensure consistent formatting across all sections.
-- Follow guidelines and examples from the course materials.
-- Submit your deliverable as a wiki page on GitHub by **February 15th at 5:00 am (GMT-5)**.
-- Ensure the time of the last edition is recorded on GitHub.
-- Any submission after the deadline will not be graded.
-
----
-
-**Contact Information:**  
-For questions or clarifications, reach out to your TA or Professor during their office hours.
