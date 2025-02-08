@@ -77,6 +77,7 @@ Based on this process, we selected the idea of a **finance app tailored to young
 
 
 - **Empathy map 5**
+![image](https://github.com/user-attachments/assets/fea2a92c-d824-43c7-835d-1555b5259184)
 
 ---
 
