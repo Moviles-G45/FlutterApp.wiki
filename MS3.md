@@ -4,11 +4,11 @@
 ---
 
 ## Table of Contents
-1. [Brainstorming Process](#brainstorming-process)
-2. [Problem Description and Decision](#problem-description-and-decision)
-3. [XY Empathy Maps](#xy-empathy-maps)
-4. [YX Personas](#yx-personas)
-5. [Solution Description](#solution-description)
+1. [Brainstorming Process](#1-brainstorming-process)
+2. [Problem Description and Decision](#2-problem-description-and-decision)
+3. [XY Empathy Maps](#3-xy-empathy-maps)
+4. [YX Personas](#4-yx-personas)
+5. [Solution Description](#5-solution-description)
 
 ---
 
