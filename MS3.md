@@ -89,5 +89,9 @@ Based on this process, we selected the idea of a **finance app tailored to young
 
 - **Persona 3**
 
+![Diagrama sin título drawio (1)](https://github.com/user-attachments/assets/1051cffe-646d-4004-89d3-70fa7b8aea67)
+
+
+
 ---
 
