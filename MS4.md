@@ -3,10 +3,10 @@
 ## 1️⃣  Problem and Solution Description (Mandatory)
 
 **Problem Description:**  
-*Provide a brief and clear summary of the problem being addressed.*
+Many young adults and university students, struggle with managing their finances due to a lack of financial education and limited experience with independent money management. This often leads to poor budgeting, overspending, and difficulty saving for both short-term and long-term goals. Without tools to help track expenses and control spending, they face financial instability and increased anxiety, ultimately impacting their ability to meet essential and personal aspirations, such as traveling or building emergency savings.
 
 **Proposed Solution:**  
-*Provide a concise description of the proposed solution to the problem.*
+The solution is a user-friendly finance app designed to support young adults in developing responsible financial habits. The app includes automated expense tracking through bank integration, personalized notifications to prevent overspending, and customizable savings goals. It also offers simple budget creation tools and gamified challenges to engage users and help them stay motivated. By providing real-time insights and alerts, the app empowers users to take control of their finances, reduce stress, and achieve both essential and personal financial goals.
 
 ---
 
