@@ -44,14 +44,14 @@ You must provide **10 business questions**, with at least the following structur
 | Type | Question                                                   |
 |------|------------------------------------------------------------|
 | 1    | *Insert question here*                                     |
+| 2    | What kind of incentives do the youth prefer to track their expenses?                                     |
+| 2    | How do notifications and alerts affect students' ability to stay within their planned budgets?                                   |
+| 2    | ⁠How do students prioritize their spending on essentials versus leisure activities?                                    |
 | 2    | *Insert question here*                                     |
-| 2    | *Insert question here*                                     |
-| 2    | *Insert question here*                                     |
-| 2    | *Insert question here*                                     |
+| 3    | How much time does the user take to track their daily expenses?                                    |
+| 3    | ⁠What financial habits influence students’ ability to save money?                                    |
 | 3    | *Insert question here*                                     |
-| 3    | *Insert question here*                                     |
-| 3    | *Insert question here*                                     |
-| 4    | *Insert question here*                                     |
+| 4    | What are the common financial spending patterns in the youth?                                |
 | 5    | *Insert question here*                                     |
 
 ---
