@@ -12,11 +12,7 @@ The solution is a user-friendly finance app designed to support young adults in 
 
 ## 2️⃣  Personas 
 
-### Persona: [Name of the Analytics Persona]
-- **Role:** *Describe the role of the persona.*
-- **Goals:** *List the main goals of the persona.*
-- **Challenges:** *Describe the challenges they face related to the problem.*
-
+![image](https://github.com/user-attachments/assets/8990fae5-9620-4634-ae58-9292661390f4)
 ---
 
 ## 3️⃣ Problems-Alternative-Solutions (PAS) Diagram 
