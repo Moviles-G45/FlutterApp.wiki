@@ -50,9 +50,9 @@ You must provide **10 business questions**, with at least the following structur
 | 2    | *Insert question here*                                     |
 | 3    | How much time does the user take to track their daily expenses?                                    |
 | 3    | ⁠What financial habits influence students’ ability to save money?                                    |
-| 3    | *Insert question here*                                     |
+| 3    | How many critical bugs have caused service interruptions in the last quarter?                                     |
 | 4    | What are the common financial spending patterns in the youth?                                |
-| 5    | *Insert question here*                                     |
+| 5    | What percentage of reported bugs directly affect core business functionality?                                     |
 
 ---
 
