@@ -17,19 +17,12 @@ The solution is a user-friendly finance app designed to support young adults in 
 
 ## 3️⃣ Problems-Alternative-Solutions (PAS) Diagram 
 
-![PAS Diagram](path/to/image.png)
 
-- This diagram should include at least:
-  - 12 alternatives (for groups of 6)
-  - 10 alternatives (for groups of 5)
-  - 8 alternatives (for groups of 4)
-  - 6 alternatives (for groups of 3)
-
-*Ensure the diagram follows course guidelines.*
-
+![PAS Gabriela](https://github.com/user-attachments/assets/ac40e790-247d-4856-b1ed-9a9fa432fefb)
 ![PAS Julian](https://github.com/user-attachments/assets/e1d16fb0-d6db-4c77-8fd9-9ddd1ace0507)
 ![PAS Miguel](https://github.com/user-attachments/assets/9f821e1a-8392-4629-8519-d960d76773e0)
 ![PAS Juan Obando](https://github.com/user-attachments/assets/2534e28e-3cb5-4d81-981d-42a00fb31d56)
+![image](https://github.com/user-attachments/assets/45e95e9b-d7bf-4e9d-87e5-420ab9572e00)
 
 
 
@@ -38,13 +31,7 @@ The solution is a user-friendly finance app designed to support young adults in 
 ---
 
 ## 4️⃣  Context Canvas 
-
-### Context Canvas for the Selected Problem
-
-*Insert detailed Context Canvas here or an image if applicable.*
-
-[See the complete context canvas here](https://drive.google.com/file/d/1GO5t3tp3h6Mdl5PS71i-Dt3ahEqnGuYs/view?usp=sharing)
-
+![image](https://github.com/user-attachments/assets/a30352d3-d020-4412-be81-0d659a52b42a)
 ---
 
 ## 5️⃣ Business Questions 
@@ -69,8 +56,6 @@ You must provide **10 business questions**, with at least the following structur
 ## 6️⃣ VD Map 
 [See the complete VD Map here](https://drive.google.com/file/d/1OQpdH3lURnvJaGN8ghfOOdnYUCLAqiUw/view?usp=sharing)
 
-- The map must include all **10 business questions**.
-- Data sources used should be obtainable through the solution or publicly available.
-
+![image](https://github.com/user-attachments/assets/18f79457-f2c3-456f-b838-06440e98b4ef)
 ---
 
