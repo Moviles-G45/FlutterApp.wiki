@@ -55,9 +55,6 @@ You must provide **10 business questions**, with at least the following structur
 
 ## 6️⃣ VD Map 
 [See the complete VD Map here](https://drive.google.com/file/d/1OQpdH3lURnvJaGN8ghfOOdnYUCLAqiUw/view?usp=sharing)
-
-![image](
 ![VD Map drawio](https://github.com/user-attachments/assets/a043cd63-3be5-44fb-9d3c-a3319c5e8456)
-)
 ---
 
