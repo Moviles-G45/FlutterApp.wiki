@@ -27,6 +27,10 @@ The solution is a user-friendly finance app designed to support young adults in 
 
 *Ensure the diagram follows course guidelines.*
 
+![PAS Julian](https://github.com/user-attachments/assets/e1d16fb0-d6db-4c77-8fd9-9ddd1ace0507)
+
+
+
 ---
 
 ## 4️⃣  Context Canvas 
