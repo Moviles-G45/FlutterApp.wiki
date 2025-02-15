@@ -29,6 +29,7 @@ The solution is a user-friendly finance app designed to support young adults in 
 
 ![PAS Julian](https://github.com/user-attachments/assets/e1d16fb0-d6db-4c77-8fd9-9ddd1ace0507)
 ![PAS Miguel](https://github.com/user-attachments/assets/9f821e1a-8392-4629-8519-d960d76773e0)
+![PAS Juan Obando](https://github.com/user-attachments/assets/2534e28e-3cb5-4d81-981d-42a00fb31d56)
 
 
 
