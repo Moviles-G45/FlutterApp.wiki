@@ -39,6 +39,8 @@ The solution is a user-friendly finance app designed to support young adults in 
 
 *Insert detailed Context Canvas here or an image if applicable.*
 
+[See the complete context canvas here](https://drive.google.com/file/d/1GO5t3tp3h6Mdl5PS71i-Dt3ahEqnGuYs/view?usp=sharing)
+
 ---
 
 ## 5️⃣ Business Questions 
@@ -61,7 +63,7 @@ You must provide **10 business questions**, with at least the following structur
 ---
 
 ## 6️⃣ VD Map 
-![VD Map](path/to/image.png)
+[See the complete VD Map here](https://drive.google.com/file/d/1OQpdH3lURnvJaGN8ghfOOdnYUCLAqiUw/view?usp=sharing)
 
 - The map must include all **10 business questions**.
 - Data sources used should be obtainable through the solution or publicly available.
