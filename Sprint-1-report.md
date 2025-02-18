@@ -41,7 +41,10 @@ Provide a VD Map displaying the business questions and data sources.
 
 ## 8. ⚙️ Functional Scenarios
 Describe functional scenarios using the book’s framework (user action, system response, execution context).
+
 ![FS1 Castillo](https://github.com/user-attachments/assets/656f5ba0-c692-471b-9006-5b24a3414fa5)
+![FS2 Castillo](https://github.com/user-attachments/assets/9e5c7354-0a31-4572-9784-abcbf1dbc0e9)
+
 
 
 
