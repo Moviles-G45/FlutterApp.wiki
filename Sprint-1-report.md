@@ -47,6 +47,8 @@ Describe functional scenarios using the book’s framework (user action, system 
 ## 9. ✅ Quality Scenarios
 Describe quality scenarios including scenario name, quality attributes, app status, context, changes, and system reaction.
 
+<img width="614" alt="Captura de pantalla 2025-02-18 a la(s) 10 39 32 a m" src="https://github.com/user-attachments/assets/085989dc-9043-482b-abc0-e47af9268fa6" />
+
 ---
 
 ## 10. 📢 Design Justifications (Viva Voce)
