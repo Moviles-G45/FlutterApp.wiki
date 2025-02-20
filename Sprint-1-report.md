@@ -26,8 +26,8 @@ List and describe PAS according to the group size requirements.
 ---
 
 ## 4. 👥 Personas
-
-
+**Analytics personas:**
+![image](https://github.com/user-attachments/assets/8990fae5-9620-4634-ae58-9292661390f4)
 ---
 
 ## 5. 🧠 Empathy Maps
