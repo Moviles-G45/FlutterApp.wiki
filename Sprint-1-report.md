@@ -48,7 +48,23 @@ List and describe PAS according to the group size requirements.
 ---
 
 ## 6. ❓ Business Questions
-List 14 
+| Type | Question                                                   |
+|------|------------------------------------------------------------|
+| 1    | What are the main challenges students face when managing their money independently?                                     |
+| 1    | completar                                   |
+| 2    | What kind of incentives do the youth prefer to track their expenses?                                     |
+| 2    | How do notifications and alerts affect students' ability to stay within their planned budgets?                                   |
+| 2    | ⁠How do students prioritize their spending on essentials versus leisure activities?                                    |
+| 2    | What features do students find most useful in a financial management app                                     |
+| 3    | How much time does the user take to track their daily expenses?                                    |
+| 3    | ⁠What financial habits influence students’ ability to save money?                                    |
+| 3    | How many critical bugs have caused service interruptions in the last quarter?                                     |
+| 3    | What are the most common reasons why students abandon financial management apps?                                  |
+| 4    | What are the common financial spending patterns in the youth?                                |
+| 4    | comp                                     |
+| 5    | What percentage of reported bugs directly affect core business functionality?                                     |
+| 5    | comp                                     |
+
 
 ---
 
