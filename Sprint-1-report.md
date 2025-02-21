@@ -98,10 +98,9 @@ List and describe PAS according to the group size requirements.
 
 ## 9. ✅ Quality Scenarios
 
+<img src="https://github.com/user-attachments/assets/be4ea095-d816-4fbe-a5b7-e0f799a14370" width="1500" />
 
-<img src="https://github.com/user-attachments/assets/be4ea095-d816-4fbe-a5b7-e0f799a14370" width="400" heigh="500" />
-
-<img src="https://github.com/user-attachments/assets/925aec8a-3b56-434e-90d3-17559844a47e" width="400" heigh="500"/>
+<img width="1500" alt="image" src="https://github.com/user-attachments/assets/47c7349f-7167-4a1f-97bf-45e88f206415" />
 
 
 ---
