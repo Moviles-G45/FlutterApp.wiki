@@ -22,7 +22,7 @@ List and describe PAS according to the group size requirements.
 
 ## 3. 🖼️ Context Canvas
 
-
+![image](https://github.com/user-attachments/assets/a30352d3-d020-4412-be81-0d659a52b42a)
 ---
 
 ## 4. 👥 Personas
@@ -130,11 +130,4 @@ Refer to the syllabus for detailed instructions.
 ## 13. 📂 Individual Process Competences
 - 📄 Readable and consistent artifacts
 - 🛠️ Usage of repository tools (Milestones, issues, Kanban board)
-
----
-
-## 📤 **Submission Instructions**
-- ⏰ Submit all required elements before the deadline.
-- 🔗 Use the group repository and follow GitHub instructions.
-- ❗ Ensure no edits after the deadline (GMT-5) to avoid a zero grade.
 
