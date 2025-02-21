@@ -9,7 +9,7 @@ The solution is a user-friendly finance app designed to support young adults in 
 
 ---
 
-## 2. 🧩 Problem Description with YX PAS Structure
+## 2. 🧩 Problem Description with PAS Structure
 List and describe PAS according to the group size requirements.
 ![PAS Gabriela](https://github.com/user-attachments/assets/ac40e790-247d-4856-b1ed-9a9fa432fefb)
 ![PAS Julian](https://github.com/user-attachments/assets/e1d16fb0-d6db-4c77-8fd9-9ddd1ace0507)
