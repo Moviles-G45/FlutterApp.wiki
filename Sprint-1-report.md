@@ -84,7 +84,13 @@ List and describe PAS according to the group size requirements.
 
 
 ![FS1 Castillo](https://github.com/user-attachments/assets/656f5ba0-c692-471b-9006-5b24a3414fa5)
-![FS2 Castillo](https://github.com/user-attachments/assets/9e5c7354-0a31-4572-9784-abcbf1dbc0e9)
+
+<img width="397" alt="image" src="https://github.com/user-attachments/assets/0f552647-34d2-4c87-9832-bf6f372cbaa6" />
+
+<img width="589" alt="image" src="https://github.com/user-attachments/assets/a534f228-a295-49f7-9998-3b63b3dbae84" />
+
+<img width="369" alt="image" src="https://github.com/user-attachments/assets/7675633b-40e9-4caa-9114-9b3352435c90" />
+
 
 
 
