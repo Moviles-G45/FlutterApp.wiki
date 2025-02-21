@@ -33,6 +33,8 @@ List and describe PAS according to the group size requirements.
 ![Diagrama sin título drawio](https://github.com/user-attachments/assets/e9089760-bef4-4cb4-9604-9d7588dcaec8)
 ![persona](https://github.com/user-attachments/assets/75357afe-c3ce-4769-9ea5-1e233b759343)
 ![Diagrama sin título drawio (1)](https://github.com/user-attachments/assets/c9c1496d-ff52-4468-8b6d-d9f5c23e189a)
+![image](https://github.com/user-attachments/assets/66052e84-efbd-47a9-89e2-d0dd969e0922)
+
 
 ---
 
