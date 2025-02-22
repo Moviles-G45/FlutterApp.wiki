@@ -134,6 +134,17 @@ To ensure seamless integration and efficiency, the backend services were structu
 Key constraints were identified to maintain a balance between scalability, performance, and usability. The system must support thousands of users without lag, handle latency for real-time data processing, and ensure secure transactions given the sensitivity of financial information. Additionally, bank API reliability was recognized as a crucial factor, as some financial institutions may not support open banking, which could limit automatic expense tracking. To maintain user engagement, gamification was carefully designed to be rewarding without feeling overwhelming or restrictive.
 Finally, we target every component of the app, from user interactions to backend architecture, was aligned with our goal of providing an intuitive, engaging, and reliable financial management tool. By anticipating real-world constraints and ensuring scalability and security, we created a robust solution tailored to the needs of young adults learning to manage their finances independently.
 - 🛡️ Quality and functional scenarios
+
+  - **Quality scenarios**  
+    Ensuring a seamless and reliable user experience in a financial application requires careful attention to key quality attributes such as resilience, performance, scalability, usability, and availability. These attributes collectively contribute to a system that is efficient, secure, and user-friendly, even in challenging conditions.
+
+Resilience plays a crucial role in maintaining data integrity, as seen in the scenario where the user loses internet connection while saving an expense. Instead of proceeding with an unstable connection and risking data loss, the app detects the issue, notifies the user, and waits until connectivity is restored. Similarly, resilience is vital in handling low-memory situations, where the app ensures smooth operation by prioritizing essential functions, automatically saving progress, and advising users to close other apps to maintain performance.
+
+Performance and usability are essential in time-sensitive scenarios, such as when a user quickly checks their budget summary between tasks. The app guarantees that financial data loads within five seconds, ensuring that users can access crucial information without delay. This same focus on performance is evident in high-server-load situations, where scalability and availability become critical. During peak times, such as payday, a surge in user traffic could slow down the system. To prevent disruptions, the app distributes requests efficiently through load balancing and prioritizes core functions like balance updates, ensuring that users experience minimal delays.
+
+  - **Functional scenarios** 
+
+
 - 🛠️ Design processes and artifacts
 
 ---
