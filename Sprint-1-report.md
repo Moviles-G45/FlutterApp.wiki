@@ -119,6 +119,12 @@ List and describe PAS according to the group size requirements.
 
 ![QS miguel](https://github.com/user-attachments/assets/e7fc4c93-0393-447b-b38a-a6aa20194a53)
 
+<img src="https://github.com/user-attachments/assets/8af0b997-d280-4598-a516-0dd9fd579dd5" width = "1500" />
+
+<img src="https://github.com/user-attachments/assets/f8b17820-8d57-42ec-b423-e8e427b8874d" width = "1500" />
+
+
+
 
 
 ---
