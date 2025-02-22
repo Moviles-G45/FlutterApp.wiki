@@ -135,4 +135,5 @@ Finally, we target every component of the app, from user interactions to backend
 ---
 
 ## 12. 🤝 Collaboration and Repository Management
-- 🧵 On Projects in this repo
+- 🧵 On Projects in this repo 
+[or click] (https://github.com/users/gaviotica911/projects/2)
