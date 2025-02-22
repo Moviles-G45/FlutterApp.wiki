@@ -105,26 +105,34 @@ List and describe PAS according to the group size requirements.
 
 ---
 
-## 10. 📢 Design Justifications (Viva Voce)
+## 10. 📢 Design Justifications 
 - 📊 Context (questions + VD map)
-- 👤 Personas, empathy maps, PAS, context canvas
+- 👤 Personas, Empathy Maps, PAS, Context Canvas:
+
+  - **Persona Development**  
+    The persona development was based on common financial behaviors and pain points observed in this demographic, such as impulsive spending, lack of budgeting habits, and difficulty in tracking expenses, evidenced in our interviews.  
+
+  - **Empathy Maps**  
+    To further empathize with the target users, we shaped our empathy maps to help us understand their thoughts, frustrations, and motivations, reinforcing the need for a simple yet effective financial management tool that provides automation, real-time notifications, and personalized insights.  
+
+  - **PAS (Pain Points, Alternatives, Solutions)**  
+    We reflected the key features by identifying pain points like overspending, missed bill payments, and lack of savings motivation, addressing them with features such as spending alerts, budgeting tools, and gamified savings challenges.  
+
+  - **Context Canvas**  
+    The context canvas provided a comprehensive framework for structuring the interactions between users, external systems, and backend services, ensuring the finance app is scalable, secure, and highly available. By mapping out these elements, we identified two core user personas, whose pain points such as difficulty tracking expenses, overspending, and lack of engagement with traditional budgeting tools, guided the app’s top features. The first one was an automated spending tracker with real-time categorization; the second one focused on integrated gamified challenges and rewards to promote consistent budgeting habits.
+In defining the app's interactions, we examined existing financial solutions like Monefy, Fintonic, and Mint but differentiated our app by offering a more engaging and personalized experience. While many budgeting apps focus only on tracking expenses, ours integrates interactive challenges, real-time spending insights, and tailored financial recommendations, reducing decision fatigue and making financial management less intimidating. The app stores transaction data until synced and cached reports for offline access, ensuring usability in low-connectivity environments.
+To ensure seamless integration and efficiency, the backend services were structured with three core components: a notification system (Firebase Cloud Messaging) for spending alerts and bill reminders, a database (Firebase) to store transactions and user profiles, and a charting API (Google Charts) to generate visual financial insights. These services enhance real-time responsiveness, allowing users to receive instant feedback on their spending habits and interact dynamically with their budgets.
+Key constraints were identified to maintain a balance between scalability, performance, and usability. The system must support thousands of users without lag, handle latency for real-time data processing, and ensure secure transactions given the sensitivity of financial information. Additionally, bank API reliability was recognized as a crucial factor, as some financial institutions may not support open banking, which could limit automatic expense tracking. To maintain user engagement, gamification was carefully designed to be rewarding without feeling overwhelming or restrictive.
+Finally, we target every component of the app, from user interactions to backend architecture, was aligned with our goal of providing an intuitive, engaging, and reliable financial management tool. By anticipating real-world constraints and ensuring scalability and security, we created a robust solution tailored to the needs of young adults learning to manage their finances independently.
 - 🛡️ Quality and functional scenarios
 - 🛠️ Design processes and artifacts
 
 ---
 
-## 11. 📜 Ethics
-Refer to the syllabus for detailed instructions.
+## 11. 📜 Ethics video
+
 
 ---
 
 ## 12. 🤝 Collaboration and Repository Management
-- 🧵 Git flow usage
-- 📋 Task reporting and progress tracking
-
----
-
-## 13. 📂 Individual Process Competences
-- 📄 Readable and consistent artifacts
-- 🛠️ Usage of repository tools (Milestones, issues, Kanban board)
-
+- 🧵 On Projects in this repo
