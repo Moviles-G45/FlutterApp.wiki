@@ -66,7 +66,7 @@ List and describe PAS according to the group size requirements.
 | 3    | How much time does the user take to track their daily expenses?                                    |
 | 3    | ⁠What financial habits influence students’ ability to save money?                                    |
 | 3    | How many critical bugs have caused service interruptions in the last quarter?                                     |
-| 3    | What are the most common reasons why students abandon financial management apps?                                  |
+| 3    | What system performance or usability issues contribute to users abandoning financial management apps?                                  |
 | 4    | What are the common financial spending patterns in the youth?                                |
 | 4    | How does seasonal spending behavior vary among students?                                     |
 | 5    | What percentage of reported bugs directly affect core business functionality?                                     |
