@@ -58,7 +58,7 @@ List and describe PAS according to the group size requirements.
 | Type | Question                                                   |
 |------|------------------------------------------------------------|
 | 1    | What are the main challenges students face when managing their money independently?                                     |
-| 1    | How do financial literacy levels impact users' ability to budget effectively?                                  |
+| 1    | How long does it take to open the application?                                  |
 | 2    | What kind of incentives do the youth prefer to track their expenses?                                     |
 | 2    | How do notifications and alerts affect students' ability to stay within their planned budgets?                                   |
 | 2    | ⁠How do students prioritize their spending on essentials versus leisure activities?                                    |
