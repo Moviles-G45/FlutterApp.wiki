@@ -62,7 +62,7 @@ List and describe PAS according to the group size requirements.
 | 2    | What is the goal that most users seek when using the app?                                    |
 | 2    | How do notifications and alerts affect students' ability to stay within their planned budgets?                                   |
 | 2    | ⁠How do students prioritize their spending on essentials versus leisure activities?                                    |
-| 2    | What features do students find most useful in a financial management app                                     |
+| 2    | How do users engage with different features, and which functionalities drive the most consistent usage?                                     |
 | 3    | How much time does the user take to track their daily expenses?                                    |
 | 3    | ⁠What financial habits influence students’ ability to save money?                                    |
 | 3    | How many critical bugs have caused service interruptions in the last quarter?                                     |
