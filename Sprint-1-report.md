@@ -91,6 +91,10 @@ List and describe PAS according to the group size requirements.
 
 <img src="https://github.com/user-attachments/assets/7675633b-40e9-4caa-9114-9b3352435c90" width="400" />
 
+<img src="https://github.com/user-attachments/assets/7fc154ee-65a8-4788-8311-089cc4ec4a88" width="400" />
+
+
+
 
 
 
@@ -135,5 +139,4 @@ Finally, we target every component of the app, from user interactions to backend
 ---
 
 ## 12. 🤝 Collaboration and Repository Management
-- 🧵 On Projects in this repo 
-[or click] (https://github.com/users/gaviotica911/projects/2)
+- 🧵 On Projects in this repo
