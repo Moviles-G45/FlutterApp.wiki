@@ -59,7 +59,7 @@ List and describe PAS according to the group size requirements.
 |------|------------------------------------------------------------|
 | 1    | What are the main challenges students face when managing their money independently?                                     |
 | 1    | How long does it take to open the application?                                  |
-| 2    | What kind of incentives do the youth prefer to track their expenses?                                     |
+| 2    | What is the goal that most users seek when using the app?                                    |
 | 2    | How do notifications and alerts affect students' ability to stay within their planned budgets?                                   |
 | 2    | ⁠How do students prioritize their spending on essentials versus leisure activities?                                    |
 | 2    | What features do students find most useful in a financial management app                                     |
