@@ -224,7 +224,7 @@ Finally, we target every component of the app, from user interactions to backend
 
 ## 11. 📜 Ethics video
 
-[Drive]https://drive.google.com/drive/folders/1ZSBNfCVj6lIemevbGCgzr7kv_iZVvgls
+[Drive](https://drive.google.com/drive/folders/1ZSBNfCVj6lIemevbGCgzr7kv_iZVvgls)
 
 ---
 
