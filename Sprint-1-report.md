@@ -129,7 +129,7 @@ List and describe PAS according to the group size requirements.
 
 ## 10. 📢 Design Justifications 
 
-- 📊 Context: Questions + VD Map  
+- ###📊 Context: Questions + VD Map  
   The proposed questions aim to uncover key insights into user behavior, financial challenges, and technical usability to refine the app’s design. The Visualization-Data (VD) Map was used as a validation tool to ensure that each question is supported by relevant data, enabling data-driven decision-making.  
 
   **1. User Behavior & Financial Challenges**  
@@ -187,7 +187,7 @@ By structuring questions around user needs, technical performance, and business 
 
 
 
-- 👤 Personas, Empathy Maps, PAS, Context Canvas:
+- ###👤 Personas, Empathy Maps, PAS, Context Canvas:
 
   - **Persona Development**  
     The persona development was based on common financial behaviors and pain points observed in this demographic, such as impulsive spending, lack of budgeting habits, and difficulty in tracking expenses, evidenced in our interviews.  
@@ -204,7 +204,7 @@ In defining the app's interactions, we examined existing financial solutions lik
 To ensure seamless integration and efficiency, the backend services were structured with three core components: a notification system (Firebase Cloud Messaging) for spending alerts and bill reminders, a database (Firebase) to store transactions and user profiles, and a charting API (Google Charts) to generate visual financial insights. These services enhance real-time responsiveness, allowing users to receive instant feedback on their spending habits and interact dynamically with their budgets.
 Key constraints were identified to maintain a balance between scalability, performance, and usability. The system must support thousands of users without lag, handle latency for real-time data processing, and ensure secure transactions given the sensitivity of financial information. Additionally, bank API reliability was recognized as a crucial factor, as some financial institutions may not support open banking, which could limit automatic expense tracking. To maintain user engagement, gamification was carefully designed to be rewarding without feeling overwhelming or restrictive.
 Finally, we target every component of the app, from user interactions to backend architecture, was aligned with our goal of providing an intuitive, engaging, and reliable financial management tool. By anticipating real-world constraints and ensuring scalability and security, we created a robust solution tailored to the needs of young adults learning to manage their finances independently.
-- 🛡️ Quality and functional scenarios
+- ###🛡️ Quality and functional scenarios
 
   - **Quality scenarios**  
     Ensuring a seamless and reliable user experience in a financial application requires careful attention to key quality attributes like resilience, performance, scalability, usability, and availability. These attributes contribute to a system that is efficient, secure, and user-friendly, even in challenging conditions. Resilience plays a crucial role in maintaining data integrity, as seen in the scenario where the user loses internet connection while saving an expense. Instead of proceeding with an unstable connection and risking data loss, the app detects the issue, notifies the user, and waits until connectivity is restored. Similarly, resilience is vital in handling low-memory situations, where the app ensures smooth operation by prioritizing essential functions, automatically saving progress, and advising users to close other apps to maintain performance. Performance and usability are essential in time-sensitive scenarios, such as when a user quickly checks their budget summary between tasks. The app guarantees that financial data loads within five seconds, ensuring that users can access crucial information without delay. This same focus on performance is evident in high server load situations, where scalability and availability become critical. During peak times, such as payday, a surge in user traffic could slow down the system. To prevent disruptions, the app distributes requests efficiently through load balancing and prioritizes core functions like balance updates, ensuring that users experience minimal delays.
@@ -213,7 +213,7 @@ Finally, we target every component of the app, from user interactions to backend
 
     Ensuring a high quality user experience requires various quality attributes, such as resilience, usability, performance, and scalability. The functional scenarios illustrate how different users interact with the app, and each scenario aligns with quality attributes to maintain reliability and efficiency under different conditions. One critical aspect is resilience, as demonstrated in scenarios where users face connectivity issues or low memory availability. For instance, Valentina, who shops online, benefits from real time notifications, ensuring that transactions are successfully registered even with temporary disconnections. Similarly, if a user like Juan loses internet connection while planning his savings, the system must pause the process and resume it once connectivity is restored. This guarantees data integrity and prevents financial miscalculations. Additionally, the app prioritizes critical features when a device experiences memory constraints, ensuring smooth operation without unnecessary disruptions. Usability and performance play a significant role in providing a seamless experience for users of varying financial knowledge. David, a young professional structuring his first budget, benefits from the intuitive allocation system that distributes his salary into predefined categories. Likewise, Sara, a retail worker, efficiently tracks her daily spending, receiving instant insights on her budget limits. These scenarios emphasize the necessity of quick data retrieval and real-time feedback, which the app ensures by optimizing response times and processing transactions promptly. The quick budget overview feature, exemplified by Juan’s scenario, allows users to access financial summaries in less than five seconds, catering to users with limited time. Scalability and availability are essential for handling high traffic, particularly during peak times such as salary days. Daniel’s case, where he links his bank account for automatic expense tracking, highlights the need for real-time synchronization and load balancing. The app must process a high volume of banking transactions efficiently, avoiding delays while sending timely notifications when a budget limit is reached. Additionally, Sofia’s scenario where she tracks expenses and visualizes trends demonstrates the necessity of a well-structured system that can accommodate numerous transactions without performance degradation.
 
-- 🛠️ Design processes and artifacts
+- ###🛠️ Design processes and artifacts
 
 ---
 
