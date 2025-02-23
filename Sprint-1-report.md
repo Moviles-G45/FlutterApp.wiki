@@ -76,7 +76,10 @@ List and describe PAS according to the group size requirements.
 ---
 
 ## 7. 🗺️ VD Map
+https://app.diagrams.net/#G1OQpdH3lURnvJaGN8ghfOOdnYUCLAqiUw#%7B%22pageId%22%3A%22Co5nbBrR2NN09ta7Q-Ko%22%7D
 
+
+![VD map drawio](https://github.com/user-attachments/assets/a5445db9-9108-4a23-9897-d9cfd1f3ec25)
 
 ---
 
