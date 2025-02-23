@@ -1,4 +1,4 @@
-# 📝 Sprint 1 Report Template 
+# 📝 Sprint 1 Report
 
 ## 1. 🔍 Problem and Solution Overview
 ### 🛠️ Selected Problem
