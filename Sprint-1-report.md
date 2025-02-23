@@ -99,7 +99,9 @@ List and describe PAS according to the group size requirements.
 
 <img src="https://github.com/user-attachments/assets/30aaacf8-fa19-4ce7-9e48-634162b5e3cf" width="400" />
 
+<img src="https://github.com/user-attachments/assets/8dac8c9e-9121-4b05-b9b4-ab912966095d" width="400" />
 
+<img src="https://github.com/user-attachments/assets/4649b537-3e07-40a0-8f50-8d8b04c58233" width="400" />
 
 
 
