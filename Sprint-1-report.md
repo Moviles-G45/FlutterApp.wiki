@@ -135,9 +135,9 @@ List and describe PAS according to the group size requirements.
   - **1. User Behavior & Financial Challenges**
   - Understanding how users manage their money is crucial for designing financial tools that address their needs.  
 
-   - What are the main challenges students face when managing their money independently?  
-   - What are the common financial spending patterns among young users?  
-   - How does seasonal spending behavior vary among students?
+      - What are the main challenges students face when managing their money independently?  
+      -- What are the common financial spending patterns among young users?  
+      - How does seasonal spending behavior vary among students?
 
 
 
