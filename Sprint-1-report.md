@@ -140,7 +140,7 @@ Understanding **how users manage their money** is crucial for designing financia
 - **What are the common financial spending patterns among young users?**  
 - **How does seasonal spending behavior vary among students?**  
 
-### 🔹 Why These Questions Matter  
+# 🔹 Why These Questions Matter  
 These questions help identify key financial struggles such as **impulse spending, difficulty budgeting, and saving challenges**. Studies, including **user interviews and surveys**, show that **financial literacy gaps** are a major barrier. Addressing these issues requires **intuitive budgeting tools, automated expense tracking, and personalized financial insights**.  
 
 # 2️⃣ User Interaction & App Engagement  
@@ -150,7 +150,7 @@ Assessing **how users interact with the app** helps identify **drop-off points**
 - **Has the user forgotten to log expenses for multiple days?**  
 - **Has the user consistently tracked expenses over the last two weeks?**  
 
-## 🔹 Why These Questions Matter  
+# 🔹 Why These Questions Matter  
 If users frequently **forget to log expenses**, implementing **push notifications, gamification, or AI-driven auto-tracking** can enhance engagement. The **VD Map links user behavior to app features**, helping optimize UX for better retention.  
 
 # 3️⃣ Feature Prioritization & Usability  
@@ -160,7 +160,7 @@ Determining **which features users value the most** ensures **efficient developm
 - **What new tools can make expense tracking faster and easier?**  
 - **What app features can encourage better saving habits?**  
 
-### 🔹 Why These Questions Matter  
+# 🔹 Why These Questions Matter  
 Validating feature usefulness helps prioritize development. Insights from **user surveys, in-app behavior tracking, and A/B testing** help identify which tools (e.g., **automatic categorization, spending insights, or savings goals**) provide the **highest value**.  
 
 # 4️⃣ Technical Performance & User Retention  
@@ -170,7 +170,7 @@ Ensuring **a fast, stable, and smooth experience** is key to retaining users.
 - **What features should be improved to prevent crashes and service interruptions?**  
 - **What system performance issues lead to app abandonment?**  
 
-### 🔹 Why These Questions Matter  
+# 🔹 Why These Questions Matter  
 Performance issues like **slow loading times or data synchronization failures** negatively impact **user retention**. Insights from **error reports, app analytics, and user feedback** help identify performance bottlenecks.  
 
 
@@ -180,7 +180,7 @@ Understanding the **relationship between app performance and user retention** is
 - **What percentage of reported bugs directly affect core business functionality?**  
 - **How does app performance influence long-term user retention?**  
 
-### 🔹 Why These Questions Matter  
+# 🔹 Why These Questions Matter  
 A high percentage of **critical bugs** (e.g., **transaction failures, incorrect balance calculations**) erodes **user trust**. The **VD Map helps quantify how technical issues contribute to user churn**, providing a roadmap for **continuous improvement**.  
 
 ---  
