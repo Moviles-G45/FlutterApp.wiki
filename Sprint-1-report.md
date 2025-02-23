@@ -133,8 +133,6 @@ List and describe PAS according to the group size requirements.
 
 The proposed questions aim to uncover **key insights into user behavior, financial challenges, and technical usability** to refine the app’s design. The **Visualization-Data (VD) Map** was used as a validation tool to ensure that each question is supported by relevant data, enabling **data-driven decision-making**.  
 
----
-
 ## 1️⃣ User Behavior & Financial Challenges  
 Understanding **how users manage their money** is crucial for designing financial tools that address their needs.  
 
@@ -144,8 +142,6 @@ Understanding **how users manage their money** is crucial for designing financia
 
 ### 🔹 Why These Questions Matter  
 These questions help identify key financial struggles such as **impulse spending, difficulty budgeting, and saving challenges**. Studies, including **user interviews and surveys**, show that **financial literacy gaps** are a major barrier. Addressing these issues requires **intuitive budgeting tools, automated expense tracking, and personalized financial insights**.  
-
----
 
 ## 2️⃣ User Interaction & App Engagement  
 Assessing **how users interact with the app** helps identify **drop-off points** and areas for improvement.  
@@ -157,8 +153,6 @@ Assessing **how users interact with the app** helps identify **drop-off points**
 ### 🔹 Why These Questions Matter  
 If users frequently **forget to log expenses**, implementing **push notifications, gamification, or AI-driven auto-tracking** can enhance engagement. The **VD Map links user behavior to app features**, helping optimize UX for better retention.  
 
----
-
 ## 3️⃣ Feature Prioritization & Usability  
 Determining **which features users value the most** ensures **efficient development** and **higher adoption rates**.  
 
@@ -168,8 +162,6 @@ Determining **which features users value the most** ensures **efficient developm
 
 ### 🔹 Why These Questions Matter  
 Validating feature usefulness helps prioritize development. Insights from **user surveys, in-app behavior tracking, and A/B testing** help identify which tools (e.g., **automatic categorization, spending insights, or savings goals**) provide the **highest value**.  
-
----
 
 ## 4️⃣ Technical Performance & User Retention  
 Ensuring **a fast, stable, and smooth experience** is key to retaining users.  
@@ -181,7 +173,6 @@ Ensuring **a fast, stable, and smooth experience** is key to retaining users.
 ### 🔹 Why These Questions Matter  
 Performance issues like **slow loading times or data synchronization failures** negatively impact **user retention**. Insights from **error reports, app analytics, and user feedback** help identify performance bottlenecks.  
 
----
 
 ## 5️⃣ Business Impact & App Stability  
 Understanding the **relationship between app performance and user retention** is critical for long-term success.  
@@ -192,14 +183,9 @@ Understanding the **relationship between app performance and user retention** is
 ### 🔹 Why These Questions Matter  
 A high percentage of **critical bugs** (e.g., **transaction failures, incorrect balance calculations**) erodes **user trust**. The **VD Map helps quantify how technical issues contribute to user churn**, providing a roadmap for **continuous improvement**.  
 
----
-
-## 📌 Conclusion  
+---  
 By structuring questions around **user needs, technical performance, and business goals**, the **VD Map** ensures that data-driven insights guide product decisions. This approach aligns **user experience, financial education, and app stability** with long-term **growth and retention strategies**.  
 
----
-
-### ✅ Key Takeaways:
 - The **VD Map** connects **user behavior, feature prioritization, and technical performance**.
 - Insights from **data tracking, surveys, and A/B testing** validate feature improvements.
 - Performance optimization is **critical** for **user engagement and retention**.
