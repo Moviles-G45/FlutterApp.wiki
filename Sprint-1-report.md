@@ -139,6 +139,10 @@ List and describe PAS according to the group size requirements.
       - What are the common financial spending patterns among young users?  
       - How does seasonal spending behavior vary among students?
 
+       **Why These Questions Matter** 
+         These questions help identify key financial struggles such as impulse spending, difficulty budgeting, and saving challenges. Studies, including user interviews and surveys, show that financial literacy gaps are a major barrier. Addressing these issues requires intuitive budgeting tools, automated expense tracking, and personalized financial insights.  
+
+
 
 
 - 👤 Personas, Empathy Maps, PAS, Context Canvas:
