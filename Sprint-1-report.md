@@ -129,6 +129,40 @@ List and describe PAS according to the group size requirements.
 
 ## 10. 📢 Design Justifications 
 - 📊 Context (questions + VD map)
+The proposed questions were designed to gather key insights into users' financial behavior, challenges in money management, and technical and UX aspects affecting app usage. We utilized the VD Map as a validation tool to structure questions covering critical areas of the app’s design.
+
+1. User Behavior & Financial Challenges
+What are the main challenges students face when managing their money independently?
+What are the common financial spending patterns in the youth?
+How does seasonal spending behavior vary among students?
+These questions help us understand the primary financial obstacles students face, ranging from impulsive spending to difficulties in budgeting and saving. Through interviews and surveys, we identified that a lack of financial literacy and poor budgeting habits are recurring issues in this demographic, justifying the need for intuitive tools that simplify money management.
+
+2. User Interaction & App Engagement
+What is the goal that most users seek when using the app?
+Has the user forgotten to log expenses for multiple days?
+Has the user consistently used the app to track expenses for the last two weeks?
+These questions assess user engagement and usage habits. A high drop-off rate or inconsistent expense tracking could indicate the need for reminders, gamification, or automated features that reduce friction in daily app usage.
+
+3. Feature Prioritization & Usability
+What features do students find most useful in a financial management app?
+What new tools can make it faster and easier for students to track their daily expenses?
+What app features can encourage saving money more effectively?
+These questions validate which features have the most significant impact on user experience and what improvements can be made to enhance retention. The feedback obtained will help prioritize functionalities such as automatic expense categorization, bank account integration, or reward-based savings systems.
+
+4. Technical Performance & User Retention
+How long does it take to open the application?
+What features should be added or improved to prevent app crashes and service interruptions?
+What system performance or usability issues contribute to users abandoning financial management apps?
+Assessing app launch speed, system stability, and performance issues ensures a smooth and frictionless experience. In our testing, we identified that long loading times or data synchronization failures could negatively impact user retention.
+
+5. Business & App Stability
+What percentage of reported bugs directly affect core business functionality?
+How does app performance impact user retention over time?
+Finally, these questions help analyze the relationship between app stability and user retention. A high percentage of errors in critical functions, such as transaction logging or bank synchronization, can reduce user trust and increase app abandonment.
+
+Together, these questions ensure that the app’s design and functionality align with real user needs and key principles of scalability, performance, and usability.
+
+
 - 👤 Personas, Empathy Maps, PAS, Context Canvas:
 
   - **Persona Development**  
