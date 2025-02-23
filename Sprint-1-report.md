@@ -155,7 +155,57 @@ Assessing **how users interact with the app** helps identify **drop-off points**
 - **Has the user consistently tracked expenses over the last two weeks?**  
 
 ### 🔹 Why These Questions Matter  
-If users frequently **forget to log expenses**, implementing **push notifications, gamification, or AI-driven auto-tracking** can enhance engagement. The **VD Map links user behavior to app features**, helping optimize UX for 
+If users frequently **forget to log expenses**, implementing **push notifications, gamification, or AI-driven auto-tracking** can enhance engagement. The **VD Map links user behavior to app features**, helping optimize UX for better retention.  
+
+---
+
+## 3️⃣ Feature Prioritization & Usability  
+Determining **which features users value the most** ensures **efficient development** and **higher adoption rates**.  
+
+- **What features do students find most useful in a financial management app?**  
+- **What new tools can make expense tracking faster and easier?**  
+- **What app features can encourage better saving habits?**  
+
+### 🔹 Why These Questions Matter  
+Validating feature usefulness helps prioritize development. Insights from **user surveys, in-app behavior tracking, and A/B testing** help identify which tools (e.g., **automatic categorization, spending insights, or savings goals**) provide the **highest value**.  
+
+---
+
+## 4️⃣ Technical Performance & User Retention  
+Ensuring **a fast, stable, and smooth experience** is key to retaining users.  
+
+- **How long does it take to open the application?**  
+- **What features should be improved to prevent crashes and service interruptions?**  
+- **What system performance issues lead to app abandonment?**  
+
+### 🔹 Why These Questions Matter  
+Performance issues like **slow loading times or data synchronization failures** negatively impact **user retention**. Insights from **error reports, app analytics, and user feedback** help identify performance bottlenecks.  
+
+---
+
+## 5️⃣ Business Impact & App Stability  
+Understanding the **relationship between app performance and user retention** is critical for long-term success.  
+
+- **What percentage of reported bugs directly affect core business functionality?**  
+- **How does app performance influence long-term user retention?**  
+
+### 🔹 Why These Questions Matter  
+A high percentage of **critical bugs** (e.g., **transaction failures, incorrect balance calculations**) erodes **user trust**. The **VD Map helps quantify how technical issues contribute to user churn**, providing a roadmap for **continuous improvement**.  
+
+---
+
+## 📌 Conclusion  
+By structuring questions around **user needs, technical performance, and business goals**, the **VD Map** ensures that data-driven insights guide product decisions. This approach aligns **user experience, financial education, and app stability** with long-term **growth and retention strategies**.  
+
+---
+
+### ✅ Key Takeaways:
+- The **VD Map** connects **user behavior, feature prioritization, and technical performance**.
+- Insights from **data tracking, surveys, and A/B testing** validate feature improvements.
+- Performance optimization is **critical** for **user engagement and retention**.
+- Addressing **financial literacy gaps** with **intelligent tools** can boost adoption.  
+
+---
 
 
 - 👤 Personas, Empathy Maps, PAS, Context Canvas:
