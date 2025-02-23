@@ -123,6 +123,8 @@ List and describe PAS according to the group size requirements.
 
 <img src="https://github.com/user-attachments/assets/485dc8a7-a148-4012-ab1b-81d8b56ab94a" width = "1500" />
 
+<img src="https://github.com/user-attachments/assets/c354471b-f484-4c21-bb94-2c7c3db7d6d5" width = "1500" />
+
 
 
 
