@@ -133,7 +133,7 @@ List and describe PAS according to the group size requirements.
 
 The proposed questions aim to uncover key insights into user behavior, financial challenges, and technical usability to refine the app’s design. The Visualization-Data (VD) Map was used as a validation tool to ensure that each question is supported by relevant data, enabling data-driven decision-making.
 
-User Behavior & Financial Challenges
+    **User Behavior & Financial Challenges**
     What are the main challenges students face when managing their money independently?
     What are the common financial spending patterns among young users?
     How does seasonal spending behavior vary among students?
