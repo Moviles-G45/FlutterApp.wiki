@@ -129,6 +129,7 @@ List and describe PAS according to the group size requirements.
 
 ## 10. 📢 Design Justifications 
 - 📊 Context (questions + VD map)
+
 The proposed questions were designed to gather key insights into users' financial behavior, challenges in money management, and technical and UX aspects affecting app usage. We utilized the VD Map as a validation tool to structure questions covering critical areas of the app’s design.
 
 1. User Behavior & Financial Challenges
