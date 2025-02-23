@@ -133,7 +133,7 @@ List and describe PAS according to the group size requirements.
 
 The proposed questions aim to uncover **key insights into user behavior, financial challenges, and technical usability** to refine the app’s design. The **Visualization-Data (VD) Map** was used as a validation tool to ensure that each question is supported by relevant data, enabling **data-driven decision-making**.  
 
-## 1️⃣ User Behavior & Financial Challenges  
+# 1️⃣ User Behavior & Financial Challenges  
 Understanding **how users manage their money** is crucial for designing financial tools that address their needs.  
 
 - **What are the main challenges students face when managing their money independently?**  
@@ -143,17 +143,17 @@ Understanding **how users manage their money** is crucial for designing financia
 ### 🔹 Why These Questions Matter  
 These questions help identify key financial struggles such as **impulse spending, difficulty budgeting, and saving challenges**. Studies, including **user interviews and surveys**, show that **financial literacy gaps** are a major barrier. Addressing these issues requires **intuitive budgeting tools, automated expense tracking, and personalized financial insights**.  
 
-## 2️⃣ User Interaction & App Engagement  
+# 2️⃣ User Interaction & App Engagement  
 Assessing **how users interact with the app** helps identify **drop-off points** and areas for improvement.  
 
 - **What is the primary goal users seek when using the app?**  
 - **Has the user forgotten to log expenses for multiple days?**  
 - **Has the user consistently tracked expenses over the last two weeks?**  
 
-### 🔹 Why These Questions Matter  
+## 🔹 Why These Questions Matter  
 If users frequently **forget to log expenses**, implementing **push notifications, gamification, or AI-driven auto-tracking** can enhance engagement. The **VD Map links user behavior to app features**, helping optimize UX for better retention.  
 
-## 3️⃣ Feature Prioritization & Usability  
+# 3️⃣ Feature Prioritization & Usability  
 Determining **which features users value the most** ensures **efficient development** and **higher adoption rates**.  
 
 - **What features do students find most useful in a financial management app?**  
@@ -163,7 +163,7 @@ Determining **which features users value the most** ensures **efficient developm
 ### 🔹 Why These Questions Matter  
 Validating feature usefulness helps prioritize development. Insights from **user surveys, in-app behavior tracking, and A/B testing** help identify which tools (e.g., **automatic categorization, spending insights, or savings goals**) provide the **highest value**.  
 
-## 4️⃣ Technical Performance & User Retention  
+# 4️⃣ Technical Performance & User Retention  
 Ensuring **a fast, stable, and smooth experience** is key to retaining users.  
 
 - **How long does it take to open the application?**  
@@ -174,7 +174,7 @@ Ensuring **a fast, stable, and smooth experience** is key to retaining users.
 Performance issues like **slow loading times or data synchronization failures** negatively impact **user retention**. Insights from **error reports, app analytics, and user feedback** help identify performance bottlenecks.  
 
 
-## 5️⃣ Business Impact & App Stability  
+# 5️⃣ Business Impact & App Stability  
 Understanding the **relationship between app performance and user retention** is critical for long-term success.  
 
 - **What percentage of reported bugs directly affect core business functionality?**  
