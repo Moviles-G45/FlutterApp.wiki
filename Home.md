@@ -20,4 +20,4 @@ We are currently in **Sprint 1**, focusing on user research and validation throu
 ### 🔗 [**Microsprint 2: User Research & Interviews**](https://github.com/gaviotica911/moviles-grupo-45/wiki/MS2) 
 ### 🔗 [**Microsprint 3: Defining a solution**](https://github.com/gaviotica911/moviles-grupo-45/wiki/MS3#-ms3-deliverables----defining-a-solution)
 ### 🔗 [**Microsprint 4: Expanding the solution description**](https://github.com/gaviotica911/moviles-grupo-45/wiki/MS4)
-  
+### 🔗 [**Sprint 1: Product Vision](https://github.com/gaviotica911/moviles-grupo-45/wiki/Sprint-1-report)
