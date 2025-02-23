@@ -133,22 +133,22 @@ List and describe PAS according to the group size requirements.
 
 The proposed questions aim to uncover key insights into user behavior, financial challenges, and technical usability to refine the app’s design. The Visualization-Data (VD) Map was used as a validation tool to ensure that each question is supported by relevant data, enabling data-driven decision-making.
 
-1️⃣ User Behavior & Financial Challenges
-What are the main challenges students face when managing their money independently?
-What are the common financial spending patterns among young users?
-How does seasonal spending behavior vary among students?
+User Behavior & Financial Challenges
+    What are the main challenges students face when managing their money independently?
+    What are the common financial spending patterns among young users?
+    How does seasonal spending behavior vary among students?
 These questions provide insight into the financial struggles students face, such as impulse spending, difficulty budgeting, and saving challenges. Research, including interviews and surveys, has shown that a lack of financial literacy is a major pain point. Addressing this requires intuitive budgeting tools, automated expense tracking, and personalized financial insights to simplify money management.
 
-2️⃣ User Interaction & App Engagement
-What is the primary goal users seek when using the app?
-Has the user forgotten to log expenses for multiple days?
-Has the user consistently tracked expenses over the last two weeks?
+User Interaction & App Engagement
+     What is the primary goal users seek when using the app?
+     Has the user forgotten to log expenses for multiple days?
+     Has the user consistently tracked expenses over the last two weeks?
 Understanding user engagement patterns helps identify drop-off points and areas for improvement. If users frequently forget to log expenses, features like push notifications, gamification, or AI-driven auto-tracking could enhance engagement. The VD Map also highlights habit-forming behaviors that can increase long-term app retention.
 
-3️⃣ Feature Prioritization & Usability
-What features do students find most useful in a financial management app?
-What new tools can make expense tracking faster and easier?
-What app features can encourage better saving habits?
+Feature Prioritization & Usability
+     What features do students find most useful in a financial management app?
+     What new tools can make expense tracking faster and easier?
+     What app features can encourage better saving habits?
 Validating feature usefulness is crucial for prioritizing development efforts. Data from user surveys, in-app behavior tracking, and A/B testing can help identify which tools (e.g., automatic categorization, spending insights, or savings goals) provide the highest value. The VD Map links these insights to potential UI/UX improvements.
 
 4️⃣ Technical Performance & User Retention
