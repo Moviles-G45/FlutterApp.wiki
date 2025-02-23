@@ -129,40 +129,33 @@ List and describe PAS according to the group size requirements.
 
 ## 10. 📢 Design Justifications 
 
-📊 Context (Questions + VD Map)
+# 📊 Context: Questions + VD Map  
 
-The proposed questions aim to uncover key insights into user behavior, financial challenges, and technical usability to refine the app’s design. The Visualization-Data (VD) Map was used as a validation tool to ensure that each question is supported by relevant data, enabling data-driven decision-making.
+The proposed questions aim to uncover **key insights into user behavior, financial challenges, and technical usability** to refine the app’s design. The **Visualization-Data (VD) Map** was used as a validation tool to ensure that each question is supported by relevant data, enabling **data-driven decision-making**.  
 
-    **User Behavior & Financial Challenges**
-    What are the main challenges students face when managing their money independently?
-    What are the common financial spending patterns among young users?
-    How does seasonal spending behavior vary among students?
-These questions provide insight into the financial struggles students face, such as impulse spending, difficulty budgeting, and saving challenges. Research, including interviews and surveys, has shown that a lack of financial literacy is a major pain point. Addressing this requires intuitive budgeting tools, automated expense tracking, and personalized financial insights to simplify money management.
+---
 
-User Interaction & App Engagement
-     What is the primary goal users seek when using the app?
-     Has the user forgotten to log expenses for multiple days?
-     Has the user consistently tracked expenses over the last two weeks?
-Understanding user engagement patterns helps identify drop-off points and areas for improvement. If users frequently forget to log expenses, features like push notifications, gamification, or AI-driven auto-tracking could enhance engagement. The VD Map also highlights habit-forming behaviors that can increase long-term app retention.
+## 1️⃣ User Behavior & Financial Challenges  
+Understanding **how users manage their money** is crucial for designing financial tools that address their needs.  
 
-Feature Prioritization & Usability
-     What features do students find most useful in a financial management app?
-     What new tools can make expense tracking faster and easier?
-     What app features can encourage better saving habits?
-Validating feature usefulness is crucial for prioritizing development efforts. Data from user surveys, in-app behavior tracking, and A/B testing can help identify which tools (e.g., automatic categorization, spending insights, or savings goals) provide the highest value. The VD Map links these insights to potential UI/UX improvements.
+- **What are the main challenges students face when managing their money independently?**  
+- **What are the common financial spending patterns among young users?**  
+- **How does seasonal spending behavior vary among students?**  
 
-4️⃣ Technical Performance & User Retention
-How long does it take to open the application?
-What features should be improved to prevent crashes and service interruptions?
-What system performance issues lead to app abandonment?
-Performance issues, such as slow loading times or data synchronization failures, can significantly impact user retention. Insights from error reports, app analytics, and user feedback help identify performance bottlenecks. The VD Map visually represents the link between technical stability and user satisfaction, ensuring a smooth experience.
+### 🔹 Why These Questions Matter  
+These questions help identify key financial struggles such as **impulse spending, difficulty budgeting, and saving challenges**. Studies, including **user interviews and surveys**, show that **financial literacy gaps** are a major barrier. Addressing these issues requires **intuitive budgeting tools, automated expense tracking, and personalized financial insights**.  
 
-5️⃣ Business Impact & App Stability
-What percentage of reported bugs directly affect core business functionality?
-How does app performance influence long-term user retention?
-These questions focus on the business implications of app stability. A high percentage of critical bugs (e.g., transaction failures, incorrect balance calculations) could erode user trust. The VD Map helps quantify how technical issues translate into user churn, providing a roadmap for continuous improvement.
+---
 
-By structuring questions around user needs, technical performance, and business goals, the VD Map ensures that data-driven insights guide product decisions. This approach aligns user experience, financial education, and app stability with long-term growth and retention strategies.
+## 2️⃣ User Interaction & App Engagement  
+Assessing **how users interact with the app** helps identify **drop-off points** and areas for improvement.  
+
+- **What is the primary goal users seek when using the app?**  
+- **Has the user forgotten to log expenses for multiple days?**  
+- **Has the user consistently tracked expenses over the last two weeks?**  
+
+### 🔹 Why These Questions Matter  
+If users frequently **forget to log expenses**, implementing **push notifications, gamification, or AI-driven auto-tracking** can enhance engagement. The **VD Map links user behavior to app features**, helping optimize UX for 
 
 
 - 👤 Personas, Empathy Maps, PAS, Context Canvas:
