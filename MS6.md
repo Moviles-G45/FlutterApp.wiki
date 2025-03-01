@@ -18,5 +18,5 @@ BACKGROUND COLOR F0F4F3
 
 Blue: 50C2C9 
 
-[Figma](Icons: Font awesome icons   Font: Poppins   BACKGROUND COLOR F0F4F3   Blue: 50C2C9 )
+[Figma](https://www.figma.com/proto/2RH8Zw9Bzu3Hyr09Y6eN6A/Moviles?node-id=12-9&t=Z8OyNzFlXbEOUAMI-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1)
 
