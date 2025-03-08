@@ -12,3 +12,4 @@ If the app notices a pattern of unlogged expenses, it prompts the user with remi
 It also detects when a user’s income is lower than usual and suggests budget reallocations accordingly.
 ## Figma:
 [FIGMA](https://www.figma.com/proto/O6vuBtaJE1ckCPK8uSryww/MS7?node-id=4-19&p=f&t=tnAYqXcYaThmed2V-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=4%3A19)
+[For editing](https://www.figma.com/design/O6vuBtaJE1ckCPK8uSryww/MS7?node-id=0-1&t=BNuWntYtYMgf6twK-1)
