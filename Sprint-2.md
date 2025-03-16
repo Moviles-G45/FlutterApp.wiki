@@ -6,7 +6,7 @@
 | 2    | How many days have passed since the last record of expenses of a user?                                 |
 | 2    | Which expense categories has the user exceeded their allocated budget for this month, and by what percentage?       |
 | 2    | ⁠How many consecutive days has the user successfully stayed within their daily spending limit?                                |
-| 2    | Which debt has not the user pay in this month?  |
+| 2    | Which debt has the user not paid this month?  |
 | 2    | How much has the user contributed to a saving goal this month?                                    |
 | 3    | What new tools can make it faster and easier for students to track their daily expenses?                                  |
 | 3    | What app features can encourage to save money more effectively                                     |
