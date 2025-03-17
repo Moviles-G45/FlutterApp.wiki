@@ -65,7 +65,9 @@ The ones in bold and with ° are the ones implemented.
 - Displays a **real-time interactive map** that helps users locate the **nearest Servibanca ATMs**.  
 - Uses the **device’s GPS sensor** to provide accurate locations and directions.  
 
-📷 **Reference:** *(Insert reference image for map view)*  
+📷 **Reference:** 
+<img width="412" alt="image" src="https://github.com/user-attachments/assets/8f8feb9e-3c0d-4edb-94f9-bc0c078aa4d9" />
+
 
 ---
 
@@ -78,9 +80,9 @@ The ones in bold and with ° are the ones implemented.
 - Displays a **smart notification banner** when a user **exceeds their budget**.  
 
 📷 **Reference:**  
-<img width="201" alt="Home Screen" src="https://github.com/user-attachments/assets/550158c9-0546-499a-9a5f-f5c27239215d" />  
+<img width="182" alt="Expense Tracking" src="https://github.com/user-attachments/assets/550158c9-0546-499a-9a5f-f5c27239215d" /> 
+--
 
----
 
 ### **4. Expense Tracking**  
 📌 **Functionality:**  
@@ -89,3 +91,13 @@ The ones in bold and with ° are the ones implemented.
 
 📷 **Reference:**  
 <img width="182" alt="Expense Tracking" src="https://github.com/user-attachments/assets/ddd89575-6e22-4b39-9250-5ec17e1a137e" />  
+--
+### **Describe the architecture of your solution by using the necessary 
+diagrams, patterns, and tactics**
+- Patterns:
+1. MVVC
+2. Singleton
+3. Facade
+4. DAO
+5. DTO
+6. Observer
