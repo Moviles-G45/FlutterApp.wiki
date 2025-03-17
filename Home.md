@@ -26,6 +26,6 @@ We are currently in **Sprint 1**, focusing on user research and validation throu
 
 ## 🚀 **Second Sprint**  
 
-### 🔗 [**Microsprint 6: Mockups](https://github.com/Moviles-G45/FlutterApp/wiki/MS6)
-### 🔗 [**Microsprint 7: Refining Mockups](https://github.com/Moviles-G45/FlutterApp/wiki/MS7)
-### 🔗 [**Sprint 2: We have an app](https://github.com/Moviles-G45/FlutterApp/wiki/Sprint-2)
+### 🔗 [**Microsprint 6: Mockups**](https://github.com/Moviles-G45/FlutterApp/wiki/MS6)
+### 🔗 [**Microsprint 7: Refining Mockups**](https://github.com/Moviles-G45/FlutterApp/wiki/MS7)
+### 🔗 [**Sprint 2: We have an app**](https://github.com/Moviles-G45/FlutterApp/wiki/Sprint-2)
