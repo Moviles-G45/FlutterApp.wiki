@@ -21,3 +21,11 @@ We are currently in **Sprint 1**, focusing on user research and validation throu
 ### 🔗 [**Microsprint 3: Defining a solution**](https://github.com/gaviotica911/moviles-grupo-45/wiki/MS3#-ms3-deliverables----defining-a-solution)
 ### 🔗 [**Microsprint 4: Expanding the solution description**](https://github.com/gaviotica911/moviles-grupo-45/wiki/MS4)
 ### 🔗 [**Sprint 1: Product Vision**](https://github.com/gaviotica911/moviles-grupo-45/wiki/Sprint-1-report)
+
+---
+
+## 🚀 **Second Sprint**  
+
+### 🔗 [**Microsprint 6: Mockups](https://github.com/Moviles-G45/FlutterApp/wiki/MS6)
+### 🔗 [**Microsprint 7: Refining Mockups](https://github.com/Moviles-G45/FlutterApp/wiki/MS7)
+### 🔗 [**Sprint 2: We have an app](https://github.com/Moviles-G45/FlutterApp/wiki/Sprint-2)
