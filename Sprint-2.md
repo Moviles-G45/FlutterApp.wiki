@@ -5,7 +5,7 @@
 | **1°**    | How long does it take to open the application?                                  |
 | **2°**    | How many days have passed since the last record of expenses of a user?                                 |
 | **2°**    | Which expense categories has the user exceeded their allocated budget for this month, and by what percentage?       |
-| 2    | ⁠How many consecutive days has the user successfully stayed within their daily spending limit?                                |
+| **2°**    | ⁠How many consecutive days has the user successfully stayed within their daily spending limit?                                |
 | 2    | Which debt has the user not paid this month?  |
 | 2    | How much has the user contributed to a saving goal this month?                                    |
 | 3    | What new tools can make it faster and easier for students to track their daily expenses?                                  |
@@ -53,7 +53,6 @@ The ones in bold and with ° are the ones implemented.
 📌 **Functionality:**  
 - Allows users to securely authenticate within the app.  
 - Supports **Google/Apple Sign-In, biometric authentication (Face ID, fingerprint), and password recovery**.  
-- Clean UI with **light and dark mode options** for accessibility.  
 
 📷 **Reference:**  
 <img width="827" alt="Login & Sign Up" src="https://github.com/user-attachments/assets/615d3824-1e36-47f9-9fee-08f9e411b989" />  
@@ -65,7 +64,6 @@ The ones in bold and with ° are the ones implemented.
 📌 **Functionality:**  
 - Displays a **real-time interactive map** that helps users locate the **nearest Servibanca ATMs**.  
 - Uses the **device’s GPS sensor** to provide accurate locations and directions.  
-- Includes a **search bar and filters** for better navigation.  
 
 📷 **Reference:** *(Insert reference image for map view)*  
 
@@ -77,7 +75,6 @@ The ones in bold and with ° are the ones implemented.
   - **Current balance**  
   - **Spending vs. budget**  
   - **Upcoming bill reminders**  
-  - **Personalized insights**  
 - Displays a **smart notification banner** when a user **exceeds their budget**.  
 
 📷 **Reference:**  
@@ -88,7 +85,6 @@ The ones in bold and with ° are the ones implemented.
 ### **4. Expense Tracking**  
 📌 **Functionality:**  
 - Allows users to **manually log expenses** while the **AI assistant auto-categorizes them**.  
-- Users can **scan receipts, add notes, and split transactions**.  
 - Provides a **visual breakdown of spending trends per category**.  
 
 📷 **Reference:**  
