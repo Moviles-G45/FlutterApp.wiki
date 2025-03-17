@@ -1,3 +1,40 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # 🌟 Welcome to the Mobile App Development team 45 Wiki 🌟  
 
 Hello! This is the dedicated space for documenting and collaborating on our **Mobile App Development** project. Here you’ll find everything you need to understand our project. 🚀  
@@ -14,8 +51,8 @@ Hello! This is the dedicated space for documenting and collaborating on our **Mo
 
 ---
 
-## 🚀 **First Sprint**  
-We are currently in **Sprint 1**, focusing on user research and validation through **Design Thinking** methodologies. The main goal of this sprint is to define the **problem space** and gather insights from potential users to refine our app idea.  
+## 🏁 **First Sprint**  
+In Sprint 1, we focused on user research and validation using Design Thinking methodologies. The main goal was to define the problem space and gather insights from potential users to refine our app idea. 
 
 ### 🔗 [**Microsprint 2: User Research & Interviews**](https://github.com/gaviotica911/moviles-grupo-45/wiki/MS2) 
 ### 🔗 [**Microsprint 3: Defining a solution**](https://github.com/gaviotica911/moviles-grupo-45/wiki/MS3#-ms3-deliverables----defining-a-solution)
@@ -25,6 +62,8 @@ We are currently in **Sprint 1**, focusing on user research and validation throu
 ---
 
 ## 🚀 **Second Sprint**  
+
+We are now in Sprint 2, where our focus shifts to developing the app. This sprint involves creating mockups, refining designs, and building the initial version of our application.
 
 ### 🔗 [**Microsprint 6: Mockups**](https://github.com/Moviles-G45/FlutterApp/wiki/MS6)
 ### 🔗 [**Microsprint 7: Refining Mockups**](https://github.com/Moviles-G45/FlutterApp/wiki/MS7)
