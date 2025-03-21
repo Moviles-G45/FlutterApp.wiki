@@ -1,103 +1,83 @@
-## 6. ❓ Business Questions
-| Type | Question                                                   |
-|------|------------------------------------------------------------|
-| 1    | What are the main challenges students face when managing their money independently?                                     |
-| **1°**    | How long does it take to open the application?                                  |
-| **2°**    | How many days have passed since the last record of expenses of a user?                                 |
-| **2°**    | Which expense categories has the user exceeded their allocated budget for this month, and by what percentage?       |
-| **2°**    | ⁠How many consecutive days has the user successfully stayed within their daily spending limit?                                |
-| 2    | Which debt has the user not paid this month?  |
-| 2    | How much has the user contributed to a saving goal this month?                                    |
-| 3    | What new tools can make it faster and easier for students to track their daily expenses?                                  |
-| 3    | What app features can encourage to save money more effectively                                     |
-| 3    | What system performance or usability issues contribute to users abandoning financial management apps?                                  |
-| **4°**    | What are the common financial spending patterns in the youth?                                |
-| 4    | How does seasonal spending behavior vary among students?                                     |
-| **5°**    | What percentage of reported bugs directly affect core business functionality?                                     |
-| 5    | How does app performance impact user retention over time?                                     |
+<h2>🧾 Sprint 2 – Deliverable Wiki</h2>
+<h3>📌 1. Business Questions (BQs)</h3>
 
----
-All type 2 questions were changed. 
-The ones in bold and with ° are the ones implemented.
-
-### **4. List of Implemented Features (IF)**  
-
-#### **a. Functionality Using a Phone Sensor:**  
-📍 **ATM Locator with Integrated GPS**  
-- The app **accesses the phone’s GPS sensor** to display a **real-time interactive map** showing the **nearest Servibanca ATMs** based on the user’s location. This ensures users can quickly find the closest ATM without manually searching.  
-
-#### **b. Functionality Answering a Type 2 Question:**  
-📊 **Budget Exceeding Alerts & Dynamic Banner Notification**  
-- When the user **exceeds their allocated budget in any expense category**, the app **analyzes spending trends and calculates the percentage of excess**. A **banner notification** appears on the dashboard, highlighting the category and suggesting budget adjustments to **prevent further overspending**.  
-
-#### **c. Context-Aware Functionality:**  
-🌙 **Weekend Night Spending Control Reminder**  
-- The app **detects weekend nights (Friday-Saturday after 8 PM)** and **proactively reminds users to manage their entertainment expenses**. This context-aware notification **prevents impulsive weekend overspending**, helping users stay within their financial goals.  
-
-#### **d. Smart Feature:**  
-🤖 **AI-Powered Automatic Expense Categorization**  
-- When users **manually log an expense**, the app’s **AI assistant analyzes the description, merchant, and transaction history** to **predict and categorize the expense automatically**. This reduces manual effort and enhances budgeting accuracy.  
-
-#### **e. User Authentication Feature:**  
-🔐 **Secure Login System with Multi-Factor Authentication (MFA)**  
-- Users can log in using **email/password, Google, or Apple ID authentication**, with an optional **biometric login (fingerprint or Face ID)** for enhanced security.  
-
-#### **f. Functionality Using External Services (Backend Connection):**  
-📩 **Automated Monthly Expense Report with Graphs**  
-- At the end of each month, the app **generates a detailed financial report**, including **spending trends, budget performance, and category-wise breakdowns**. This report is **automatically sent to the user via email** using **external cloud services and backend integration**.  
+Type | Question | Implemented | Rationale
+-- | -- | -- | --
+1 | What are the main challenges students face when managing their money independently? | ❌ | User research insight
+1° | How long does it take to open the application? | ✅ | Monitors app performance
+2° | How many days have passed since the last record of expenses of a user? | ✅ | Tracks user engagement
+2° | Which expense categories has the user exceeded their allocated budget for this month, and by what percentage? | ✅ | Enables proactive budgeting alerts
+2° | How many consecutive days has the user successfully stayed within their daily spending limit? | ✅ | Encourages positive financial habits
+2 | Which debt has the user not paid this month? | ❌ | Useful for financial reminders
+2 | How much has the user contributed to a saving goal this month? | ❌ | Tracks saving consistency
+3 | What new tools can make it faster and easier for students to track their daily expenses? | ❌ | Helps define product improvements
+3 | What app features can encourage users to save money more effectively? | ❌ | Supports feature prioritization
+3 | What system performance or usability issues contribute to users abandoning financial management apps? | ❌ | Helps improve user retention
+4° | What are the common financial spending patterns in the youth? | ✅ | Helps with user segmentation
+4 | How does seasonal spending behavior vary among students? | ❌ | Supports tailored recommendations
+5° | What percentage of reported bugs directly affect core business functionality? | ✅ | Prioritizes critical bug fixes
+5 | How does app performance impact user retention over time? | ❌ | Measures long-term technical impact
 
 
----
-
-### **1. Log In & Sign Up**  
-📌 **Functionality:**  
-- Allows users to securely authenticate within the app.  
-- Supports **Google/Apple Sign-In, biometric authentication (Face ID, fingerprint), and password recovery**.  
-
-📷 **Reference:**  
-<img width="827" alt="Login & Sign Up" src="https://github.com/user-attachments/assets/615d3824-1e36-47f9-9fee-08f9e411b989" />  
-
-
----
-
-### **2. Interactive Map (ATM Locator)**  
-📌 **Functionality:**  
-- Displays a **real-time interactive map** that helps users locate the **nearest Servibanca ATMs**.  
-- Uses the **device’s GPS sensor** to provide accurate locations and directions.  
-
-📷 **Reference:** 
-<img width="412" alt="image" src="https://github.com/user-attachments/assets/8f8feb9e-3c0d-4edb-94f9-bc0c078aa4d9" />
-
-
----
-
-### **3. Home Dashboard**  
-📌 **Functionality:**  
-- Provides an **overview of the user’s financial health**, including:  
-  - **Current balance**  
-  - **Spending vs. budget**  
-  - **Upcoming bill reminders**  
-- Displays a **smart notification banner** when a user **exceeds their budget**.  
-
-📷 **Reference:**  
-<img width="182" alt="Expense Tracking" src="https://github.com/user-attachments/assets/550158c9-0546-499a-9a5f-f5c27239215d" /> 
---
-
-
-### **4. Expense Tracking**  
-📌 **Functionality:**  
-- Allows users to **manually log expenses** while the **AI assistant auto-categorizes them**.  
-- Provides a **visual breakdown of spending trends per category**.  
-
-📷 **Reference:**  
-<img width="182" alt="Expense Tracking" src="https://github.com/user-attachments/assets/ddd89575-6e22-4b39-9250-5ec17e1a137e" />  
---
-### **Describe the architecture of your solution by using the necessary 
-diagrams, patterns, and tactics**
-- Patterns:
-1. MVVC
-2. Singleton
-3. Facade
-4. DAO
-5. DTO
-6. Observer
+<blockquote>
+<p><strong>Note</strong>: All type 2 questions were updated from Sprint 1. The bold ones with a ° are already implemented.</p>
+</blockquote>
+<hr>
+<h3>✅ 2. List of Implemented Features (IF)</h3>
+<h4>a. Functionality Using a Phone Sensor</h4>
+<p>📍 <strong>ATM Locator with Integrated GPS</strong></p>
+<ul>
+<li>The app uses the <strong>device’s GPS sensor</strong> to display a <strong>real-time map of nearby Servibanca ATMs</strong>, helping users withdraw cash efficiently.</li>
+</ul>
+<h4>b. Functionality Answering a Type 2 Question</h4>
+<p>📊 <strong>Budget Exceeding Alerts with Dynamic Notification Banner</strong></p>
+<ul>
+<li>Analyzes monthly expenses to <strong>detect overspending per category</strong>, displays a <strong>banner with the overspending percentage</strong>, and suggests budget adjustments.</li>
+</ul>
+<h4>c. Context-Aware Functionality</h4>
+<p>🌙 <strong>Weekend Night Spending Reminder</strong></p>
+<ul>
+<li>Detects <strong>weekend nights (Friday–Saturday after 8 PM)</strong> and sends a <strong>proactive alert</strong> to help users <strong>control entertainment spending</strong>.</li>
+</ul>
+<h4>d. Smart Feature</h4>
+<p>🤖 <strong>AI-Powered Automatic Expense Categorization</strong></p>
+<ul>
+<li>The app uses an <strong>AI assistant</strong> to predict and <strong>automatically categorize expenses</strong> based on <strong>description, merchant, and user history</strong>.</li>
+</ul>
+<h4>e. User Authentication Feature</h4>
+<p>🔐 <strong>Secure Login with Multi-Factor Authentication (MFA)</strong></p>
+<ul>
+<li>Users can log in via <strong>email/password</li>
+</ul>
+<h4>f. Functionality Using External Services</h4>
+<p>📩 <strong>Automated Monthly Expense Report</strong></p>
+<ul>
+<li>Generates a <strong>detailed monthly financial report</strong> with charts and analysis and <strong>sends it to the user via email</strong>, using a <strong>backend cloud service</strong>.</li>
+</ul>
+<hr>
+<h3>📊 3. Analytics Pipeline (AP)</h3>
+<p>📌 <strong>Analytics Stack Pipeline Diagram</strong><br>
+<em>(Insert image here, e.g., from Lucidchart / draw.io)</em></p>
+<h4>Description of the Pipeline:</h4>
+<ol>
+<li><strong>Data Collection</strong> – User activity: expenses, logins, GPS location.</li>
+<li><strong>Preprocessing (Backend)</strong> – Cleansing, transformation, enrichment.</li>
+<li><strong>Storage</strong> – Local DB (SQLite) and Cloud DB (e.g., Firebase/Firestore).</li>
+<li><strong>Analytics Engine</strong> – Runs queries and aggregates data to answer BQs.</li>
+<li><strong>Visualization</strong> – Answers are shown through banners, charts, and reports.</li>
+</ol>
+<hr>
+<h3>🏗️ 4. Architecture Design (AD)</h3>
+<p>📌 <strong>Used Patterns:</strong></p>
+<ul>
+<li><strong>MVVM</strong> – Separation of View, ViewModel, and Model for better testability.</li>
+<li><strong>Singleton</strong> – Manages session and global app state.</li>
+<li><strong>Facade</strong> – Provides unified access to services (e.g., API, sensors).</li>
+<li><strong>DAO (Data Access Object)</strong> – Encapsulates data access logic (local DB).</li>
+<li><strong>DTO (Data Transfer Object)</strong> – Secure data exchange between layers.</li>
+<li><strong>Observer</strong> – Updates UI in real-time based on data changes.</li>
+</ul>
+<p>📌 <strong>Architecture Diagrams:</strong><br>
+<em>(Add component/class/data flow diagrams here)</em></p>
+<p>📌 <strong>Design Rationale:</strong><br>
+The <strong>MVVM pattern</strong> was chosen to promote clean separation of concerns and enhance code maintainability. <strong>Singleton</strong> ensures consistent state across the app. <strong>Facade</strong> simplifies interaction with APIs and hardware. <strong>DAO</strong> and <strong>DTO</strong> improve data modularity. <strong>Observer</strong> enables real-time UI updates.</p>
