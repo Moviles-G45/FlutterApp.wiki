@@ -49,7 +49,8 @@ Type | Question | Implemented | Rationale
 <ul>
 <li>Users can log in via <strong>email/password</li>
 
-![Simulator Screenshot](https://github.com/user-attachments/assets/6257869f-efc2-47a6-85f4-c0be58f78a2b)
+<img src="https://github.com/user-attachments/assets/6257869f-efc2-47a6-85f4-c0be58f78a2b" width="300">
+
 
 ![Simulator Screenshot - iPhone 16 Pro - 2025-03-21 at 17 06 38](https://github.com/user-attachments/assets/fa4f268a-03c2-451f-919b-7ae8af4e869b)
 
