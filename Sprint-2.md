@@ -29,21 +29,33 @@ Type | Question | Implemented | Rationale
 <ul>
 <li>The app uses the <strong>device’s GPS sensor</strong> to display a <strong>real-time map of nearby Servibanca ATMs</strong>, helping users withdraw cash efficiently.</li>
 </ul>
+
+<img src="https://github.com/user-attachments/assets/d05e2ac9-ef2e-4a29-9b07-e69e561d2a9f" width="300">
+<img src="https://github.com/user-attachments/assets/3931200b-6a6b-4d3d-934d-1a97ea95360a" width="300">
+
 <h4>b. Functionality Answering a Type 2 Question</h4>
 <p>📊 <strong>Budget Exceeding Alerts with Dynamic Notification Banner</strong></p>
 <ul>
 <li>Analyzes monthly expenses to <strong>detect overspending per category</strong>, displays a <strong>banner with the overspending percentage</strong>, and suggests budget adjustments.</li>
 </ul>
+
+<img src="https://github.com/user-attachments/assets/588a2572-1e2f-43fb-99a4-dd6f2f19e045" width="300">
+
 <h4>c. Context-Aware Functionality</h4>
 <p>🌙 <strong>Weekend Night Spending Reminder</strong></p>
 <ul>
 <li>Detects <strong>weekend nights (Friday–Saturday after 8 PM)</strong> and sends a <strong>proactive alert</strong> to help users <strong>control entertainment spending</strong>.</li>
 </ul>
+
+<img src="https://github.com/user-attachments/assets/9202a84d-1797-4147-9719-ffc7ccd65127" width="300">
+
 <h4>d. Smart Feature</h4>
 <p>🤖 <strong>AI-Powered Automatic Expense Categorization</strong></p>
 <ul>
 <li>The app uses an <strong>AI assistant</strong> to predict and <strong>automatically categorize expenses</strong> based on <strong>description, merchant, and user history</strong>.</li>
 </ul>
+
+
 <h4>e. User Authentication Feature</h4>
 <p>🔐 <strong>Secure Login with Multi-Factor Authentication (MFA)</strong></p>
 <ul>
@@ -60,6 +72,8 @@ Type | Question | Implemented | Rationale
 <ul>
 <li>Generates a <strong>detailed monthly financial report</strong> with charts and analysis and <strong>sends it to the user via email</strong>, using a <strong>backend cloud service</strong>.</li>
 </ul>
+
+
 <hr>
 <h3>📊 3. Analytics Pipeline (AP)</h3>
 <p>📌 <strong>Analytics Stack Pipeline Diagram</strong><br>
