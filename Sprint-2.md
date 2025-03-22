@@ -77,14 +77,15 @@ Type | Question | Implemented | Rationale
 <hr>
 <h3>📊 3. Analytics Pipeline (AP)</h3>
 <p>📌 <strong>Analytics Stack Pipeline Diagram</strong><br>
-<em>(Insert image here, e.g., from Lucidchart / draw.io)</em></p>
+<img src="https://github.com/user-attachments/assets/302d63c7-83b1-4702-b978-99612a5204ff" width="300">
+
 <h4>Description of the Pipeline:</h4>
 <ol>
 <li><strong>Data Collection</strong> – User activity: expenses, logins, GPS location.</li>
 <li><strong>Preprocessing (Backend)</strong> – Cleansing, transformation, enrichment.</li>
-<li><strong>Storage</strong> – Local DB (SQLite) and Cloud DB (e.g., Firebase/Firestore).</li>
+<li><strong>Storage</strong> – Cloud SQL and Firebase.</li>
 <li><strong>Analytics Engine</strong> – Runs queries and aggregates data to answer BQs.</li>
-<li><strong>Visualization</strong> – Answers are shown through banners, charts, and reports.</li>
+<li><strong>Visualization</strong> – Answers are shown through banners, charts, and reports in Power BI.</li>
 </ol>
 <hr>
 <h3>🏗️ 4. Architecture Design (AD)</h3>
