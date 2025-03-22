@@ -77,7 +77,7 @@ Type | Question | Implemented | Rationale
 <hr>
 <h3>📊 3. Analytics Pipeline (AP)</h3>
 <p>📌 <strong>Analytics Stack Pipeline Diagram</strong><br>
-<img src="https://github.com/user-attachments/assets/302d63c7-83b1-4702-b978-99612a5204ff" width="300">
+<img src="https://github.com/user-attachments/assets/302d63c7-83b1-4702-b978-99612a5204ff" width="700">
 
 <h4>Description of the Pipeline:</h4>
 <ol>
