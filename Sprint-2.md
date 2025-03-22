@@ -104,6 +104,8 @@ Type | Question | Implemented | Rationale
 <em>(Add component/class/data flow diagrams here)</em></p>
 <p>📌 <strong>Design Rationale:</strong><br>
 The <strong>MVVM pattern</strong> was chosen to promote clean separation of concerns and enhance code maintainability. <strong>Singleton</strong> ensures consistent state across the app. <strong>Facade</strong> simplifies interaction with APIs and hardware. <strong>DAO</strong> and <strong>DTO</strong> improve data modularity. <strong>Observer</strong> enables real-time UI updates.</p>
+<img src="https://github.com/user-attachments/assets/c8c6192c-f7f0-4c23-8e54-ad371c55ef35">
+
 
 
 <h3>🎥 5. Ethic Video</h3>
