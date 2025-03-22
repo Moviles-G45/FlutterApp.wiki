@@ -83,8 +83,8 @@ Type | Question | Implemented | Rationale
 <ol>
 <li><strong>Data Collection</strong> – User activity: expenses, logins, GPS location.</li>
 <li><strong>Preprocessing (Backend)</strong> – Cleansing, transformation, enrichment.</li>
-<li><strong>Storage</strong> – Cloud SQL and Firebase.</li>
-<li><strong>Analytics Engine</strong> – Runs queries and aggregates data to answer BQs.</li>
+<li><strong>Storage</strong> – Cloud SQL, Firebase and Cloud Storage.</li>
+<li><strong>Analytics Engine</strong> – Runs queries and aggregates data to answer BQs using BigQuery.</li>
 <li><strong>Visualization</strong> – Answers are shown through banners, charts, and reports in Power BI.</li>
 </ol>
 <hr>
