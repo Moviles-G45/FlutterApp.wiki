@@ -106,6 +106,10 @@ Type | Question | Implemented | Rationale
 The <strong>MVVM pattern</strong> was chosen to promote clean separation of concerns and enhance code maintainability. <strong>Singleton</strong> ensures consistent state across the app. <strong>Facade</strong> simplifies interaction with APIs and hardware. <strong>DAO</strong> and <strong>DTO</strong> improve data modularity. <strong>Observer</strong> enables real-time UI updates.</p>
 
 
-<h4> 5. Ethic Video:</h4>
-You can watch the video that discusses ethical considerations in our project here:  
-<a href="https://drive.google.com/file/d/1h0bXtr4x0F_YKONQKKptK2iDulE02dkf/view?usp=drive_link" target="_blank">Ethic Video Link</a></p>
+<h3>🎥 5. Ethic Video</h3>
+<p>📌 <strong>Ethical Considerations:</strong><br>
+This video highlights the main ethical principles considered during the development of the project, such as data privacy, and the importance of financial inclusion for students.</p>
+
+<p>📌 <strong>Watch the Video:</strong><br>
+<a href="https://drive.google.com/file/d/1h0bXtr4x0F_YKONQKKptK2iDulE02dkf/view?usp=drive_link" target="_blank">👉 Click here to view the Ethic Video</a></p>
+
