@@ -70,7 +70,9 @@ Type | Question | Implemented | Rationale
 <h4>f. Functionality Using External Services</h4>
 <p>📩 <strong>Automated Monthly Expense Report</strong></p>
 <ul>
-<li>Generates a <strong>detailed monthly financial report</strong> with charts and analysis and <strong>sends it to the user via email</strong>, using a <strong>backend cloud service</strong>.</li>
+<li>Generates a <strong>detailed monthly financial report</strong> and <strong>sends it to the user via email</strong>, using a <strong>backend cloud service</strong>.</li>
+<img src="https://github.com/user-attachments/assets/3bfd7b92-12a9-4cdb-bd6d-d2acd15f5fa8" width="300">
+
 </ul>
 
 
