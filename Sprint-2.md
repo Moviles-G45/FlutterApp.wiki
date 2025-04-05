@@ -7,7 +7,7 @@ Type | Question | Implemented | Rationale
 1° | How long does it take to open the application? | ✅ | Monitors app performance
 2° | How many days have passed since the last record of expenses of a user? | ✅ | Tracks user engagement
 2° | Which expense categories has the user exceeded their allocated budget for this month, and by what percentage? | ✅ | Enables proactive budgeting alerts
-2° | How many consecutive days has the user successfully stayed within their daily spending limit? | ✅ | Encourages positive financial habits
+2° | How many consecutive days has the user successfully stayed within their monthly spending limit? | ✅ | Encourages positive financial habits
 2 | Which debt has the user not paid this month? | ❌ | Useful for financial reminders
 2 | How much has the user contributed to a saving goal this month? | ❌ | Tracks saving consistency
 3 | What new tools can make it faster and easier for students to track their daily expenses? | ❌ | Helps define product improvements
