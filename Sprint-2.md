@@ -14,7 +14,7 @@ Type | Question | Implemented | Rationale
 3 | What app features can encourage users to save money more effectively? | ❌ | Supports feature prioritization
 3 | What system performance or usability issues contribute to users abandoning financial management apps? | ❌ | Helps improve user retention
 4° | What are the common financial spending patterns in the youth? | ✅ | Helps with user segmentation
-4 | How does seasonal spending behavior vary among students? | ❌ | Supports tailored recommendations
+4 | What are the months in which the users spend the most? | ❌ | Supports tailored recommendations
 5° | What percentage of reported bugs directly affect core business functionality? | ✅ | Prioritizes critical bug fixes
 5 | How does app performance impact user retention over time? | ❌ | Measures long-term technical impact
 
