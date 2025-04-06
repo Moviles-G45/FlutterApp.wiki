@@ -14,10 +14,11 @@
 ### 2. Main Screen Without Internet
 
 - If the user is on the **main screen** and has **no internet connection**, the data shown (such as cards and the last transaction) will be retrieved from **local cache**.
-- If the user attempts to **scroll down**, a **loading icon** will appear to indicate that more data cannot be loaded without a connection.
+- If the user attempts to **scroll down**, a **loading icon** will appear to indicate that more data cannot be loaded without a connection with a message notifying the wifi error.
 - The **balance** will automatically update **as soon as the user regains internet access**.
 
-<img width="433" alt="Offline Main Screen" src="https://github.com/user-attachments/assets/f720b119-5393-42de-8441-ff94efe1e8cf" />
+<img width="433" alt="Offline Main Screen" src="https://github.com/user-attachments/assets/3074418d-0422-48cb-a538-130b4ce10a6d" />
+
 
 ---
 
