@@ -40,7 +40,19 @@
 
 ### e. Multi-threading Strategies
 
-- Specify what is your multi-threading strategy.
+## 🧠 Smart Multithreading Strategy
+
+To ensure smooth performance, especially as the list of monitored malls grows, the proximity detection algorithm is offloaded to a background thread using Dart’s `Isolate`. Is important because geolocation + bulk distance checking can be performance-intensive. Also because running this in a background thread avoids UI lag and improves battery efficiency. And finallt, this is especially scalable if the app expands to support hundreds of geofenced locations.
+
+**How It Works:**
+
+- The app continuously runs a timer (every 5 minutes) to check the user's current GPS location.
+- A separate `Isolate` is spawned to compare this location against the list of mall coordinates.
+- This offloads CPU work (such as multiple distance calculations) away from the main UI thread, ensuring that the app remains responsive.
+- If the user is close to a mall, the `Isolate` sends back the mall’s name, and a local notification is displayed and recorded.
+
+---
+
 
 ### f. Caching
 
