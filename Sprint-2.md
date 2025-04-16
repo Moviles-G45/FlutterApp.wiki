@@ -72,6 +72,22 @@ Type | Question | Implemented | Rationale
 <ul>
 <li>Generates a <strong>detailed monthly financial report</strong> and <strong>sends it to the user via email</strong>, using a <strong>backend cloud service</strong>.</li>
 <img src="https://github.com/user-attachments/assets/3bfd7b92-12a9-4cdb-bd6d-d2acd15f5fa8" width="300">
+<h4>g. Functionality Name: Nearby Shopping Notification</h4>
+
+Description:
+
+This feature automatically detects when a user is near a shopping mall or commercial center and sends a personalized push notification reminding them to log any recent purchases. The notification acts as a real-time prompt, helping users maintain accurate expense tracking and stay within their budget goals.
+
+Example Notification:
+
+🛍️ "You're near Parque La Colina Mall — Did you spend on food or shopping? Log your transaction now to stay on budget!"
+
+Context Awareness:
+
+The app uses geolocation services to determine proximity (within ~150 meters) to a curated list of over 20 major shopping malls in Bogotá.
+
+If a user is detected near one of these places, a notification is triggered with relevant context.
+
 
 </ul>
 
