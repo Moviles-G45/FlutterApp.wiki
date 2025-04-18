@@ -57,12 +57,5 @@ To ensure smooth performance, especially as the list of monitored malls grows, t
 ### f. Caching
 
 - **Main Screen Without Internet:**
-  - **Images and Visual Assets:** Use an in-memory caching system (e.g., `NSCache`) to store images and other UI resources, allowing quick rendering of the interface.
-  - **Loading Indicators:** Show a spinner or loading icon to indicate that more data can’t be fetched, while using cached content to maintain responsiveness.
-
-- **Transactions Without Internet:**
-  - **Optimistic UI Updates:** Use in-memory caching to instantly reflect a "pending" transaction status in the UI, giving the user immediate feedback while waiting for sync.
-
-- **Map Without Internet (Optional):**
-  - **Map Tile Caching (Future Option):** Although maps are disabled offline, if limited offline map functionality is added later, you could cache selected map tiles to disk for specific regions—just be mindful of storage size.
+  - The app implements a lightweight caching strategy using the `shared_preferences` package to ensure data availability and a smooth user experience, even without internet access. When the user is online, essential data such as balance and expenses are fetched from the backend and stored locally as key-value pairs. If the user loses connectivity, the app automatically retrieves this cached data to display on the main screen, allowing the user to continue accessing financial information without disruption. Once the connection is restored, the app refreshes the data from the backend and updates the cache accordingly, maintaining consistency between online and offline states.
 
