@@ -14,7 +14,21 @@
 
 ### a. Features Delivered
 
-- List all the features that you will deliver in this sprint (including those that you already had in Sprint 2).
+- List all the features that you will deliver in this sprint (including those that you already had in Sprint 2).<h4>g. Functionality Name: Nearby Shopping Notification</h4>
+
+Description:
+
+This feature automatically detects when a user is near a shopping mall or commercial center and sends a personalized push notification reminding them to log any recent purchases. The notification acts as a real-time prompt, helping users maintain accurate expense tracking and stay within their budget goals.
+
+Example Notification:
+
+🛍️ "You're near Parque La Colina Mall — Did you spend on food or shopping? Log your transaction now to stay on budget!"
+
+Context Awareness:
+
+The app uses geolocation services to determine proximity (within ~150 meters) to a curated list of over 20 major shopping malls in Bogotá.
+
+If a user is detected near one of these places, a notification is triggered with relevant context.
 
 ### b. Sprint BQs (Business Questions)
 
