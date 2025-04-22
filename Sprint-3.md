@@ -46,7 +46,7 @@ If a user is detected near one of these places, a notification is triggered with
   - **Localized Messages:** Preload and store OS-specific error messages in local resources (e.g., string files) to ensure they're available offline.
 
 - **Main Screen Without Internet:**
-  - **Essential Data:** Save key information like cards and recent transactions in a local database (using Core Data or SQLite), so the app can display them when offline.
+  - For the main app, we use SharedPreferences, which allows key-value data to be saved directly to the user's device. This strategy is part of our eventual connectivity approach and ensures a seamless experience when there's no connection. For example, we cache the monthly balance and expenses to display them immediately even if the user is offline. Additionally, we use this technique as part of our offline-first strategy, ensuring the app can continue to function with reliable data while the connection is reestablished. This solution is lightweight, persistent, and suitable for storing temporary data without requiring a complex local database.
 
 - **Transactions Without Internet:**
   - **Transaction Queue:** Persist transactions initiated without internet in durable local storage (Core Data/SQLite) to be synced automatically once the device reconnects.
