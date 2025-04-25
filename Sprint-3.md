@@ -1,75 +1,245 @@
+
+<h1>🧩 Sprint 3 - Deliverables</h1>
+<hr>
+<h2>🚀 Functionalities and Design Details</h2>
+<h3>📌 a. Features Delivered</h3>
+<hr>
+<h4>1. 📍 Geofencing Purchase Reminder</h4>
+<p><strong>Description:</strong><br>
+This feature automatically detects when a user is near a shopping mall or commercial center and sends a personalized push notification reminding them to log any recent purchases. The notification acts as a real-time prompt, helping users maintain accurate expense tracking and stay within their budget goals.</p>
+<p><strong>Example Notification:</strong></p>
+<blockquote>
+<p>🛍️ <em>"You're near Parque La Colina Mall — Did you spend on food or shopping? Log your transaction now to stay on budget!"</em></p>
+</blockquote>
+<p><strong>Context Awareness:</strong></p>
+<ul>
+<li>
+<p>The app uses geolocation services to determine proximity (~150 meters) to a curated list of over 20 major shopping malls in Bogotá.</p>
+</li>
+<li>
+<p>When detected near a mall, a notification is triggered with relevant context.</p>
+</li>
+</ul>
+<hr>
+<h4>2. 🌙 Weekend Night Spending Reminder</h4>
+<p><strong>Description:</strong><br>
+Detects weekend nights (Friday–Saturday after 8 PM) and sends a notification alert to help users control entertainment spending.</p>
+<hr>
+<h2>📈 Business Questions (BQs)</h2>
+
+Member | Business Question | Sprint
+-- | -- | --
+Gabriela | How many consecutive months has the user successfully stayed within their monthly spending limit? | Sprint 2
+Juanda Obando | (Pending) | Sprint 2
+Juanda Castillo | Which are the categories of type ‘needs’ in which the users spend the most? | Sprint 2
+Santiago | (Pending) | Sprint 2
+Miguel | How many consecutive months has the user successfully stayed within their monthly spending limit? | Sprint 2
+Julian | How many days have passed since the last record of expenses of a user? | Sprint 2
+Gabriela | How much has the user contributed to a saving goal this month? | Sprint 3
+Juanda Obando | Which expense categories has the user exceeded their allocated budget for this month, and by what percentage? | Sprint 3
+Juanda Castillo | (Pending) | Sprint 3
+Santiago | (Pending) | Sprint 3
+Miguel | Which are the categories of type ‘wants’ in which the users spend the most? | Sprint 3
+Julian | What are the months in which the users spend the most? | Sprint 3
+
+
+<hr>
+<h2>🔗 Eventual Connectivity Strategies</h2>
+<ul>
+<li>
+<p>📄 <a href="https://github.com/Moviles-G45/FlutterApp/wiki/Solutions-with-eventual-connectivity-strategies">Solutions with Eventual Connectivity Strategies</a></p>
+</li>
+</ul>
+<hr>
+<h2>🗂️ Local Storage Strategies</h2>
+<ul>
+<li>
+<p><strong>Authentication and Recovery Without Internet:</strong></p>
+<ul>
+<li>
+<p><strong>Tokens and Credentials:</strong> Securely store user tokens and credentials in iOS Keychain after successful authentication.</p>
+</li>
+<li>
+<p><strong>Localized Messages:</strong> Preload and store OS-specific error messages locally to ensure availability offline.</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>Main Screen Without Internet:</strong></p>
+<ul>
+<li>
+<p>Use of <strong>SharedPreferences</strong> to cache monthly balance and expenses, ensuring immediate offline access.</p>
+</li>
+<li>
+<p>Supports an <strong>offline-first</strong> strategy for reliability even during disconnections.</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>Transactions Without Internet:</strong></p>
+<ul>
+<li>
+<p><strong>Transaction Queue:</strong> Persist offline-initiated transactions in durable local storage (Core Data/SQLite) to sync once reconnected.</p>
+</li>
+<li>
+<p><strong>Data Security:</strong> Implement encryption or verification mechanisms to protect stored transactions.</p>
+</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h2>🧠 Multi-threading Strategies</h2>
+<h3>Smart Multithreading Strategy</h3>
+<p>To ensure smooth performance, especially with multiple geofenced malls, the proximity detection algorithm is offloaded to a background thread using Dart’s <code inline="">Isolate</code>.</p>
+<p><strong>How It Works:</strong></p>
+<ul>
+<li>
+<p>Every 5 minutes, the app checks the user’s GPS location.</p>
+</li>
+<li>
+<p>A separate <code inline="">Isolate</code> compares the user’s location to mall coordinates.</p>
+</li>
+<li>
+<p>Reduces CPU load on the main thread, improves UI responsiveness, and saves battery.</p>
+</li>
+<li>
+<p>When proximity is confirmed, the <code inline="">Isolate</code> sends back the mall’s name, triggering a notification.</p>
+</li>
+</ul>
+<hr>
+<h2>🧹 Caching Strategies</h2>
+<ul>
+<li>
+<p><strong>Main Screen Caching:</strong></p>
+<ul>
+<li>
+<p>Uses the <code inline="">shared_preferences</code> package to cache essential data like balance and expenses.</p>
+</li>
+<li>
+<p>If the user loses connection, cached data ensures seamless display of financial information.</p>
+</li>
+<li>
+<p>Upon reconnection, the app refreshes the data from the backend, keeping the cache updated.</p>
+</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h2>🎥 Ethics Reflection Video</h2>
+<ul>
+<li>
+<p><strong>Link to Video</strong>: [Insert video link here]</p>
+</li>
+</ul>
+<hr>
+<h1>✅ End of Sprint 3 Deliverable</h1>
+<hr>
+<p>¿Te gustaría que además prepare una versión <strong>en Word</strong> o <strong>PDF</strong> limpia con este formato, lista para que la subas directo si te la piden en otro medio? 🚀<br>
+(sería automático y te evitaría problemas de formato en la Wiki).</p></body></html>¡Claro! Aquí tienes tu contenido **arreglado visualmente en Markdown**, sin modificar el contenido que me diste: solo mejorando el orden, separación de secciones y pequeños detalles estéticos para que luzca más limpio en la Wiki.
+
+---
+
 # 🧩 Sprint 3 - Deliverables
 
 ---
 
-## 1. Changes Made Since the Previous Sprint
+## 🚀 Functionalities and Design Details
 
-- [ ] Brief summary of the changes implemented since Sprint 2.  
-- [ ] Link to the changelog or documentation showing the changes.  
-- [ ] Applied feedback and observations.  
+### 📌 a. Features Delivered
 
 ---
 
-## 9. Functionalities and Design Details
+#### 1. 📍 Geofencing Purchase Reminder
 
-### a. Features Delivered
-
-- List all the features that you will deliver in this sprint (including those that you already had in Sprint 2).<h4>g. Functionality Name: Nearby Shopping Notification</h4>
-
-Description:
-
+**Description:**  
 This feature automatically detects when a user is near a shopping mall or commercial center and sends a personalized push notification reminding them to log any recent purchases. The notification acts as a real-time prompt, helping users maintain accurate expense tracking and stay within their budget goals.
 
-Example Notification:
+**Example Notification:**  
+> 🛍️ *"You're near Parque La Colina Mall — Did you spend on food or shopping? Log your transaction now to stay on budget!"*
 
-🛍️ "You're near Parque La Colina Mall — Did you spend on food or shopping? Log your transaction now to stay on budget!"
-
-Context Awareness:
-
-The app uses geolocation services to determine proximity (within ~150 meters) to a curated list of over 20 major shopping malls in Bogotá.
-
-If a user is detected near one of these places, a notification is triggered with relevant context.
-
-### b. Sprint BQs (Business Questions)
-
-- Specify your BQs for this sprint.
-
-### c. Eventual Connectivity Strategies
-
--[Solutions with eventual connectivity strategies](https://github.com/Moviles-G45/FlutterApp/wiki/Solutions-with-eventual-connectivity-strategies)](https://github.com/Moviles-G45/FlutterApp/wiki/Solutions-with-eventual-connectivity-strategies)
-
-
-### d. Local Storage
-
-- **Authentication and Recovery Without Internet:**
-  - **Tokens and Credentials:** Securely store user tokens and credentials in iOS Keychain after a successful authentication.
-  - **Localized Messages:** Preload and store OS-specific error messages in local resources (e.g., string files) to ensure they're available offline.
-
-- **Main Screen Without Internet:**
-  - For the main app, we use SharedPreferences, which allows key-value data to be saved directly to the user's device. This strategy is part of our eventual connectivity approach and ensures a seamless experience when there's no connection. For example, we cache the monthly balance and expenses to display them immediately even if the user is offline. Additionally, we use this technique as part of our offline-first strategy, ensuring the app can continue to function with reliable data while the connection is reestablished. This solution is lightweight, persistent, and suitable for storing temporary data without requiring a complex local database.
-
-- **Transactions Without Internet:**
-  - **Transaction Queue:** Persist transactions initiated without internet in durable local storage (Core Data/SQLite) to be synced automatically once the device reconnects.
-  - **Data Security:** Implement encryption or verification mechanisms to ensure the integrity and confidentiality of stored transactions.
-
-### e. Multi-threading Strategies
-
-## 🧠 Smart Multithreading Strategy
-
-To ensure smooth performance, especially as the list of monitored malls grows, the proximity detection algorithm is offloaded to a background thread using Dart’s `Isolate`. Is important because geolocation + bulk distance checking can be performance-intensive. Also because running this in a background thread avoids UI lag and improves battery efficiency. And finallt, this is especially scalable if the app expands to support hundreds of geofenced locations.
-
-**How It Works:**
-
-- The app continuously runs a timer (every 5 minutes) to check the user's current GPS location.
-- A separate `Isolate` is spawned to compare this location against the list of mall coordinates.
-- This offloads CPU work (such as multiple distance calculations) away from the main UI thread, ensuring that the app remains responsive.
-- If the user is close to a mall, the `Isolate` sends back the mall’s name, and a local notification is displayed and recorded.
+**Context Awareness:**  
+- The app uses geolocation services to determine proximity (~150 meters) to a curated list of over 20 major shopping malls in Bogotá.
+- When detected near a mall, a notification is triggered with relevant context.
 
 ---
 
+#### 2. 🌙 Weekend Night Spending Reminder
 
-### f. Caching
+**Description:**  
+Detects weekend nights (Friday–Saturday after 8 PM) and sends a notification alert to help users control entertainment spending.
+
+---
+
+## 📈 Business Questions (BQs)
+
+| Member | Business Question | Sprint |
+|:-------|:------------------|:-------|
+| Gabriela | How many consecutive months has the user successfully stayed within their monthly spending limit? | Sprint 2 |
+| Juanda Obando | *(Pending)* | Sprint 2 |
+| Juanda Castillo | Which are the categories of type ‘needs’ in which the users spend the most? | Sprint 2 |
+| Santiago | *(Pending)* | Sprint 2 |
+| Miguel | How many consecutive months has the user successfully stayed within their monthly spending limit? | Sprint 2 |
+| Julian | How many days have passed since the last record of expenses of a user? | Sprint 2 |
+| Gabriela | How much has the user contributed to a saving goal this month? | Sprint 3 |
+| Juanda Obando | Which expense categories has the user exceeded their allocated budget for this month, and by what percentage? | Sprint 3 |
+| Juanda Castillo | *(Pending)* | Sprint 3 |
+| Santiago | *(Pending)* | Sprint 3 |
+| Miguel | Which are the categories of type ‘wants’ in which the users spend the most? | Sprint 3 |
+| Julian | What are the months in which the users spend the most? | Sprint 3 |
+
+---
+
+## 🔗 Eventual Connectivity Strategies
+
+- 📄 [[Solutions with Eventual Connectivity Strategies](https://github.com/Moviles-G45/FlutterApp/wiki/Solutions-with-eventual-connectivity-strategies)](https://github.com/Moviles-G45/FlutterApp/wiki/Solutions-with-eventual-connectivity-strategies)
+
+---
+
+## 🗂️ Local Storage Strategies
+
+- **Authentication and Recovery Without Internet:**
+  - **Tokens and Credentials:** Securely store user tokens and credentials in iOS Keychain after successful authentication.
+  - **Localized Messages:** Preload and store OS-specific error messages locally to ensure availability offline.
 
 - **Main Screen Without Internet:**
-  - The app implements a lightweight caching strategy using the `shared_preferences` package to ensure data availability and a smooth user experience, even without internet access. When the user is online, essential data such as balance and expenses are fetched from the backend and stored locally as key-value pairs. If the user loses connectivity, the app automatically retrieves this cached data to display on the main screen, allowing the user to continue accessing financial information without disruption. Once the connection is restored, the app refreshes the data from the backend and updates the cache accordingly, maintaining consistency between online and offline states.
+  - Use of **SharedPreferences** to cache monthly balance and expenses, ensuring immediate offline access.
+  - Supports an **offline-first** strategy for reliability even during disconnections.
 
+- **Transactions Without Internet:**
+  - **Transaction Queue:** Persist offline-initiated transactions in durable local storage (Core Data/SQLite) to sync once reconnected.
+  - **Data Security:** Implement encryption or verification mechanisms to protect stored transactions.
+
+---
+
+## 🧠 Multi-threading Strategies
+
+### Smart Multithreading Strategy
+
+To ensure smooth performance, especially with multiple geofenced malls, the proximity detection algorithm is offloaded to a background thread using Dart’s `Isolate`.
+
+**How It Works:**
+- Every 5 minutes, the app checks the user’s GPS location.
+- A separate `Isolate` compares the user’s location to mall coordinates.
+- Reduces CPU load on the main thread, improves UI responsiveness, and saves battery.
+- When proximity is confirmed, the `Isolate` sends back the mall’s name, triggering a notification.
+
+---
+
+## 🧹 Caching Strategies
+
+- **Main Screen Caching:**
+  - Uses the `shared_preferences` package to cache essential data like balance and expenses.
+  - If the user loses connection, cached data ensures seamless display of financial information.
+  - Upon reconnection, the app refreshes the data from the backend, keeping the cache updated.
+
+---
+
+## 🎥 Ethics Reflection Video
+
+- **Link to Video**: [Insert video link here]
+
+---
+
+# ✅ End of Sprint 3 Deliverable
+
+---
