@@ -37,7 +37,7 @@ Detects weekend nights (Friday–Saturday after 8 PM) and sends a notification a
 | Juanda Obando | *(Pending)* | Sprint 2 |
 | Juanda Castillo | Which are the categories of type ‘needs’ in which the users spend the most? | Sprint 2 |
 | Santiago | *(Pending)* | Sprint 2 |
-| Miguel | How many consecutive months has the user successfully stayed within their monthly spending limit? | Sprint 2 |
+| Miguel | How many consecutive months has the user successfully stayed within a fixed monthly spending limit? | Sprint 2 |
 | Julian | How many days have passed since the last record of expenses of a user? | Sprint 2 |
 | Gabriela | How much has the user contributed to a saving goal this month? | Sprint 3 |
 | Juanda Obando | Which expense categories has the user exceeded their allocated budget for this month, and by what percentage? | Sprint 3 |
