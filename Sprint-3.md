@@ -50,7 +50,7 @@ Detects weekend nights (Friday–Saturday after 8 PM) and sends a notification a
 
 ## 🔗 Eventual Connectivity Strategies
 
-- 📄 [Solutions with eventual connectivity strategies](https://github.com/Moviles-G45/FlutterApp/wiki/Solutions-with-eventual-connectivity-strategies)](https://github.com/Moviles-G45/FlutterApp/wiki/Solutions-with-eventual-connectivity-strategies)
+- 📄 [Solutions with eventual connectivity strategies](https://github.com/Moviles-G45/FlutterApp/wiki/Solutions-with-eventual-connectivity-strategies)
 
 ---
 
@@ -95,10 +95,5 @@ To ensure smooth performance, especially with multiple geofenced malls, the prox
 
 ## 🎥 Ethics Reflection Video
 
-- **Link to Video**: [Insert video link here]
+- **Link to Video**: [link](https://drive.google.com/drive/folders/1N0nr_5a574RpV9NjlbCvzwgMQwWOmxWw?usp=sharing)
 
----
-
-# ✅ End of Sprint 3 Deliverable
-
----
