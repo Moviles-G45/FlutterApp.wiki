@@ -26,6 +26,21 @@ This view provides a graphical representation of expenses by category, allowing 
 ![Viewing Expenses by Category](https://github.com/user-attachments/assets/1185f3ba-64a9-43e8-974d-7b432da03112)
 
 #### 2.3 💰 Monthly Budget Creation
-The budget creation view allows users to set a personalized budget for each category, as well as an overall monthly budget. The user can input their desired savings goal and allocate amounts to each category. The interface provides guidance on how to balance spending and saving effectively. Once the budget is set, the app will track progress and provide notifications when milestones are reached.
+The budget creation view allows users to set a personalized budget for each category, as well as an overall monthly budget. The user can input their desired savings goal and allocate amounts to each category. 
 
+### 💡 **Budget View Features:**
+
+- 📅 **Displays Current Month's Budget:**
+    - If a budget exists for the current month, it shows a message:
+        
+        > "Your actual budget for this month is: [amount]"
+        > 
+    - If no budget exists, it displays:
+        
+        > "No budget for this month."
+        > 
+- 🌐 **Offline Support:**
+    - If the user is offline, a banner appears to notify them.
+    - When attempting to update or save the budget while offline, an alert will indicate the lack of connectivity.
+    - Offline data is retrieved from local cache (using SharedPreferences).
 ![Monthly Budget Creation](https://github.com/user-attachments/assets/5995d00d-fbd8-40fc-a87c-245bbef9a056)
