@@ -44,3 +44,37 @@ The budget creation view allows users to set a personalized budget for each cate
     - When attempting to update or save the budget while offline, an alert will indicate the lack of connectivity.
     - Offline data is retrieved from local cache (using SharedPreferences).
 ![Monthly Budget Creation](https://github.com/user-attachments/assets/5995d00d-fbd8-40fc-a87c-245bbef9a056)
+
+
+### 🛠️ **Budget View Implementation Strategy:**
+
+### 🌍 **1. Eventual Connectivity:**
+
+- The Budget View implements a strategy to handle **network disruptions** seamlessly:
+    - If the user is **online**, the budget data is retrieved from the **API**.
+    - If the user is **offline**, the budget data is loaded from **SharedPreferences**.
+    - A **banner** will notify the user when the device is offline.
+    - Trying to update the budget while offline will trigger an **alert message**.
+
+### 🧵 **2. Multi-Threading/Concurrency:**
+
+To enhance responsiveness and performance, the Budget View leverages **multithreading** using the following techniques:
+
+- 🧩 **Isolate for API Calls:**
+    - The **saving and updating** of the budget are handled in an **isolate** to ensure that the UI remains responsive.
+    - This separation prevents the main UI thread from blocking during network communication.
+- ⚙️ **Future with Handler for Budget Validation:**
+    - When the user submits a new budget, the app calculates the **sum of percentages** (needs, wants, savings) to ensure they equal **100%**.
+    - This calculation uses a **Future with a handler** to validate the inputs asynchronously.
+    - If the sum does not equal 100%, an **error message** is displayed.
+
+### 💾 **3. Local Storage:**
+
+The budget data is stored locally using **SharedPreferences** to provide offline access. This cache is updated every time the budget is successfully retrieved or saved.
+
+- 🚀 **Saving the Budget:**
+    - When the budget is updated or created, it is **stored in the local cache**.
+    - The data is serialized to JSON format for easy retrieval.
+- 🔄 **Retrieving the Budget:**
+    - On startup or when accessing the Budget View, the app checks **connectivity**.
+    - If offline, it loads the **last saved budget** from **SharedPreferences**.
