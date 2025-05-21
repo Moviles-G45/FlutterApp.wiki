@@ -78,3 +78,5 @@ The budget data is stored locally using **SharedPreferences** to provide offline
 - 🔄 **Retrieving the Budget:**
     - On startup or when accessing the Budget View, the app checks **connectivity**.
     - If offline, it loads the **last saved budget** from **SharedPreferences**.
+
+###📈 Micro-Optimizations
