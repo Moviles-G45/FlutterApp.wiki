@@ -79,4 +79,20 @@ The budget data is stored locally using **SharedPreferences** to provide offline
     - On startup or when accessing the Budget View, the app checks **connectivity**.
     - If offline, it loads the **last saved budget** from **SharedPreferences**.
 
-### 📈 Micro-Optimizations
+### 📈 Micro-Optimizations 
+**1. Avoid Creating Unnecessary Objects**
+Every time a new object is instantiated, it consumes memory and increases pressure on the garbage collector. This can degrade performance, especially in loops or high-frequency operations. Micro-optimization involves avoiding redundant or short-lived object creation. 
+![image](https://github.com/user-attachments/assets/cbaf2afc-dd44-4718-a1da-d2690de3c676)
+Here, "Bearer $token" creates a new String object on every call.
+![image](https://github.com/user-attachments/assets/d77bfa62-0c31-42e1-8bba-785246ca6097)
+If this value is reused multiple times in the same context, it could be stored in a variable
+
+**2. Use Memory-Friendly Data Structures**
+Android offers optimized alternatives to common Java collections for specific use cases. For instance, SparseArray is more memory-efficient than HashMap when using integer keys. If your app uses simple in-memory caching (like your TransactionMemoryCache), and you plan to store multiple transactions indexed by IDs, switching to SparseArray can reduce memory usage significantly, especially on lower-end devices.
+
+
+**3. Use Lifecycle-Aware Scopes to Prevent Memory Leaks**
+Using viewModelScope to launch coroutines in your ViewModel ensures that any ongoing tasks are automatically canceled when the ViewModel is cleared. This prevents potential memory leaks and wasted CPU cycles from background operations continuing after the screen is destroyed. It also promotes better app stability and battery efficiency by respecting the component lifecycle.
+
+
+
