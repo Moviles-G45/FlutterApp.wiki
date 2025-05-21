@@ -91,12 +91,21 @@ Here, "Bearer $token" creates a new String object on every call.
 
 If this value is reused multiple times in the same context, it could be stored in a variable
 
-**2. Use Memory-Friendly Data Structures**
-Android offers optimized alternatives to common Java collections for specific use cases. For instance, SparseArray is more memory-efficient than HashMap when using integer keys. If your app uses simple in-memory caching (like your TransactionMemoryCache), and you plan to store multiple transactions indexed by IDs, switching to SparseArray can reduce memory usage significantly, especially on lower-end devices.
+**2. Prefer Primitive Types Over Wrapper Classes**
+Wrapper classes (Integer, Double, etc.) involve additional memory and CPU overhead due to object allocation and boxing/unboxing. Primitive types (int, double) are more efficient and should be used when nullability is not needed.
+
+![image](https://github.com/user-attachments/assets/faa1d11f-023f-44eb-bca2-1a4a041c8052)
+
+These are nullable Int? types. If categoryId and userId are guaranteed to be non-null in practice, they can be declared as non-nullable Int primitives to avoid unnecessary overhead:
+
+![image](https://github.com/user-attachments/assets/50579348-9301-4d39-850e-ad1ef0234a21)
+
 
 
 **3. Use Lifecycle-Aware Scopes to Prevent Memory Leaks**
-Using viewModelScope to launch coroutines in your ViewModel ensures that any ongoing tasks are automatically canceled when the ViewModel is cleared. This prevents potential memory leaks and wasted CPU cycles from background operations continuing after the screen is destroyed. It also promotes better app stability and battery efficiency by respecting the component lifecycle.
+Using viewModelScope to launch coroutines in the ViewModel ensures that any ongoing tasks are automatically canceled when the ViewModel is cleared. This prevents potential memory leaks and wasted CPU cycles from background operations continuing after the screen is destroyed. It also promotes better app stability and battery efficiency by respecting the component lifecycle.
+
+![image](https://github.com/user-attachments/assets/e8e237c6-f1ba-430f-9452-0af3940d7826)
 
 
 
