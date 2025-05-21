@@ -81,10 +81,14 @@ The budget data is stored locally using **SharedPreferences** to provide offline
 
 ### 📈 Micro-Optimizations 
 **1. Avoid Creating Unnecessary Objects**
-Every time a new object is instantiated, it consumes memory and increases pressure on the garbage collector. This can degrade performance, especially in loops or high-frequency operations. Micro-optimization involves avoiding redundant or short-lived object creation. 
+Every time a new object is instantiated, it consumes memory and increases pressure on the garbage collector. This can degrade performance, especially in loops or high-frequency operations. Micro-optimization involves avoiding redundant or short-lived object creation.
+ 
 ![image](https://github.com/user-attachments/assets/cbaf2afc-dd44-4718-a1da-d2690de3c676)
+
 Here, "Bearer $token" creates a new String object on every call.
+
 ![image](https://github.com/user-attachments/assets/d77bfa62-0c31-42e1-8bba-785246ca6097)
+
 If this value is reused multiple times in the same context, it could be stored in a variable
 
 **2. Use Memory-Friendly Data Structures**
