@@ -109,7 +109,7 @@ Using viewModelScope to launch coroutines in the ViewModel ensures that any ongo
 
 **Results**
 Before:
-![image](https://github.com/user-attachments/assets/674a61b5-b7d9-4873-a28b-12a086eea48a)
+![image](https://github.com/user-attachments/assets/1ef1661a-22d9-4a76-8c1d-c5fa6bd24c61)
 
 
 After:
