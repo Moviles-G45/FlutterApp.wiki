@@ -118,8 +118,8 @@ As part of the performance optimization process, memory profiling was conducted 
 Insight: While allocation count increased in the post-optimization session, total retained memory significantly dropped — suggesting faster deallocation and improved memory churn.
 
 2. Deallocations and Memory Retention
-* * Before: A small number of objects (10) remained in memory (Remaining Bytes ≈ 123,239).
-* * After: Although the number of allocations grew due to more dynamic activity, deallocations also scaled well, and retained memory remained manageable. The observed improvement in memory lifecycle handling suggests that objects are now freed sooner and more effectively, lowering leak risk.
+ * Before: A small number of objects (10) remained in memory (Remaining Bytes ≈ 123,239).
+ * After: Although the number of allocations grew due to more dynamic activity, deallocations also scaled well, and retained memory remained manageable. The observed improvement in memory lifecycle handling suggests that objects are now freed sooner and more effectively, lowering leak risk.
 
 3.  Allocation Size
 * * Before: Total allocation size through malloc was ~2.1 MB.
