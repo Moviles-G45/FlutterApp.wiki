@@ -79,7 +79,7 @@ The budget data is stored locally using **SharedPreferences** to provide offline
     - On startup or when accessing the Budget View, the app checks **connectivity**.
     - If offline, it loads the **last saved budget** from **SharedPreferences**.
 
-### 📈 Micro-Optimizations 
+### 📈 Micro-Optimizations - Kotlin
 **1. Avoid Creating Unnecessary Objects**
 Every time a new object is instantiated, it consumes memory and increases pressure on the garbage collector. This can degrade performance, especially in loops or high-frequency operations. Micro-optimization involves avoiding redundant or short-lived object creation.
  
@@ -122,7 +122,7 @@ As part of the performance optimization process, memory profiling was conducted 
  * **Before:** The malloc method accounted for 344 allocations with a total memory footprint of approximately 2.14 MB.
  * **After:** Allocations via malloc dropped drastically to 29,509, but thanks to optimization of memory handling and increased efficiency, the remaining memory usage dropped from ~123 KB to ~9.2 MB, despite a higher number of allocations due to possible dynamic loading.
 
-Insight: While allocation count increased in the post-optimization session, total retained memory significantly dropped — suggesting faster deallocation and improved memory churn.
+While allocation count increased in the post-optimization session, total retained memory significantly dropped — suggesting faster deallocation and improved memory churn.
 
 **2. Deallocations and Memory Retention**
  * **Before:** A small number of objects (10) remained in memory (Remaining Bytes ≈ 123,239).
@@ -132,13 +132,13 @@ Insight: While allocation count increased in the post-optimization session, tota
  * **Before:** Total allocation size through malloc was ~2.1 MB.
  * **After:** Even though total allocation size increased to ~169 MB, this is tied to more complete testing coverage or more active usage. What matters more is that memory was released properly afterward.
 
-Insight: This increase could reflect better or more complete test coverage during the session or higher UI interaction. Importantly, the system successfully released most of the allocated memory.
+This increase could reflect better or more complete test coverage during the session or higher UI interaction. Importantly, the system successfully released most of the allocated memory.
 
 **4.  CPU Time (Total Cost)**
  * **Before:** malloc operations consumed ~10 ms of CPU time.
  * **After:** The cost increased to ~2.4 seconds due to broader activity during profiling but did not result in elevated memory pressure, proving the app scales better post-optimization.
 
-Insight: The increase in CPU time is not inherently negative; when paired with effective memory release, it shows the system handles more work without degrading performance or memory stability.
+The increase in CPU time is not inherently negative; when paired with effective memory release, it shows the system handles more work without degrading performance or memory stability.
 
 **5.  Heap Usage Breakdown**
 The breakdown of allocation methods (malloc, calloc, realloc) showed:
