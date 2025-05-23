@@ -108,6 +108,13 @@ Using viewModelScope to launch coroutines in the ViewModel ensures that any ongo
 ![image](https://github.com/user-attachments/assets/e8e237c6-f1ba-430f-9452-0af3940d7826)
 
 **Results**
+Before:
+![image](https://github.com/user-attachments/assets/674a61b5-b7d9-4873-a28b-12a086eea48a)
+
+
+After:
+![image](https://github.com/user-attachments/assets/72759317-33ed-4d67-b4c4-b88c802818ab)
+
 
 As part of the performance optimization process, memory profiling was conducted using Android Studio’s Profiler tool. The analysis compared memory usage metrics before and after implementing micro-optimizations such as minimizing object creation, preferring primitive types over wrappers, and reducing memory leaks through proper lifecycle-aware coroutine scopes.
 
