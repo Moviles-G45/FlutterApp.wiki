@@ -108,4 +108,15 @@ Using viewModelScope to launch coroutines in the ViewModel ensures that any ongo
 ![image](https://github.com/user-attachments/assets/e8e237c6-f1ba-430f-9452-0af3940d7826)
 
 
+## 📈 Business Questions (BQs)
+
+| Member | Business Question | 
+|:-------|:------------------|
+| Gabriela | "What percentage of monthly income is being allocated to each spending category (WANTS, NEEDS, SAVINGS) for each user in the current year?"| 
+| Juanda Obando | *(Pending)* | Sprint 2 |
+| Juanda Castillo | *(Pending)* | 
+| Santiago | *(Pending)* | 
+| Miguel | *(Pending)* | 
+| Julian | *(Pending)* | 
+
 
