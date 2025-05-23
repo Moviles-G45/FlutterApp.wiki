@@ -3,7 +3,7 @@
 #### 1.1 📊 Group Expenses by Category
 This functionality allows users to group their expenses according to predefined categories such as food, transportation, entertainment, utilities, and more. It implements caching strategies to ensure that grouped data is retrieved efficiently, even when offline. Users can easily view a breakdown of their spending habits within each category, providing insights into where their money goes. This is particularly useful for identifying patterns and making more informed budgeting decisions.
 
-![Group Expenses by Category](https://github.com/user-attachments/assets/ec0f72ba-dacb-4bf0-b8bb-66117bfa4f9c)
+<img src="https://github.com/user-attachments/assets/ec0f72ba-dacb-4bf0-b8bb-66117bfa4f9c" width="300">
 
 #### 1.2 📂 View Expenses by Category
 Users can view a detailed breakdown of expenses sorted by category. This view not only presents a clear visualization of spending patterns but also leverages local storage strategies to maintain data availability without relying on a constant internet connection. The data is automatically updated with each new entry, ensuring accuracy in financial tracking. The use of local storage optimizes app performance and provides a seamless user experience.
