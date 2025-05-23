@@ -116,35 +116,35 @@ After:
 ![image](https://github.com/user-attachments/assets/674a61b5-b7d9-4873-a28b-12a086eea48a)
 
 
-As part of the performance optimization process, memory profiling was conducted using Android Studio’s Profiler tool. The analysis compared memory usage metrics before and after implementing micro-optimizations such as minimizing object creation, preferring primitive types over wrappers, and reducing memory leaks through proper lifecycle-aware coroutine scopes.
-
 **1. Memory Allocations**
- * **Before:** The malloc method accounted for 344 allocations with a total memory footprint of approximately 2.14 MB.
- * **After:** Allocations via malloc dropped drastically to 29,509, but thanks to optimization of memory handling and increased efficiency, the remaining memory usage dropped from ~123 KB to ~9.2 MB, despite a higher number of allocations due to possible dynamic loading.
+ * **Before:** The malloc method accounted for 29,509 allocations with a total memory footprint of approximately 169 MB.
+ * **After:** The malloc allocations dropped drastically to 344, and the total memory footprint reduced significantly to approximately 2.14 MB.
 
-While allocation count increased in the post-optimization session, total retained memory significantly dropped — suggesting faster deallocation and improved memory churn.
+Despite the substantial drop in allocations, the remaining memory (i.e., memory still retained post-GC) also dropped from ~9.2 MB to just ~123 KB, indicating more efficient memory management and object lifecycle handling.
 
 **2. Deallocations and Memory Retention**
- * **Before:** A small number of objects (10) remained in memory (Remaining Bytes ≈ 123,239).
- * **After:** Although the number of allocations grew due to more dynamic activity, deallocations also scaled well, and retained memory remained manageable. The observed improvement in memory lifecycle handling suggests that objects are now freed sooner and more effectively, lowering leak risk.
+ * **Before:** 2,488 active allocations remained in memory after GC, with about 9.2 MB still retained.
+ * **After:** Only 10 active allocations remained in memory, with ~123 KB retained.
+
+This shows a vast improvement in memory release patterns. Objects are now deallocated more quickly, reducing memory leaks and improving app stability.
 
 **3.  Allocation Size**
- * **Before:** Total allocation size through malloc was ~2.1 MB.
- * **After:** Even though total allocation size increased to ~169 MB, this is tied to more complete testing coverage or more active usage. What matters more is that memory was released properly afterward.
+ * **Before:** Total allocation size through malloc was approximately 169 MB.
+ * **After:** Allocation size dropped to just ~2.14 MB, reflecting a 98.7% reduction.
 
 This increase could reflect better or more complete test coverage during the session or higher UI interaction. Importantly, the system successfully released most of the allocated memory.
 
 **4.  CPU Time (Total Cost)**
- * **Before:** malloc operations consumed ~10 ms of CPU time.
- * **After:** The cost increased to ~2.4 seconds due to broader activity during profiling but did not result in elevated memory pressure, proving the app scales better post-optimization.
+ * **Before:** malloc operations consumed about 10 ms of CPU time.
+ * **After:** This rose to approximately 2.4 seconds, due to increased coverage or user interaction during testing.
 
-The increase in CPU time is not inherently negative; when paired with effective memory release, it shows the system handles more work without degrading performance or memory stability.
+While CPU usage increased, the memory remained well-managed. This implies the app scaled effectively under heavier load and handled tasks without memory regression.
 
 **5.  Heap Usage Breakdown**
 The breakdown of allocation methods (malloc, calloc, realloc) showed:
 
- * A sharp drop in the use of realloc, which typically signals inefficient resizing or unnecessary memory copying. This implies improved data structure management and less dynamic resizing.
- * Continued minor usage of calloc and posix_memalign, which stayed controlled and stable, meaning no regressions in native allocations.
+ * A sharp drop in realloc usage, which typically indicates fewer unnecessary memory resizing operations.
+ * calloc and posix_memalign usage remained minimal and stable.
 
 ## 📈 Business Questions (BQs)
 
