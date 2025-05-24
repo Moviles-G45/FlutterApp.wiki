@@ -297,6 +297,7 @@ The breakdown of allocation methods (malloc, calloc, realloc) showed:
 | 15  |What is the average percentage that users adjust for the "needs" budget in the last month?                                     | Juan Castillo   | Sprint 4 |
 | 16 | What is the average spending distribution across category types (e.g., Needs, Wants, Savings) for users with an active budget compared to users without one, during a specific period? | Julian Escobar | Sprint 4 |
 | 17 | What is the trend in average monthly net balance (income - expenses) for users, segmented by their tenure in the application (e.g., 0-3 months, 4-6 months, 7-12 months, +12 months) and observed over different months? | Santiago Paez | Sprint 4 |
+| 18 | What is the correlation between users’ expense transaction frequency and their monthly budget adherence rate over the last quarter? | Miguel Ariza | Sprint 4 |
 
 
 ## 🎥 Ethics Reflection Video
