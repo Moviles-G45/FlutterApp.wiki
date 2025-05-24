@@ -74,4 +74,39 @@ After implementing the isolate optimization, we re-ran the Flutter performance p
 
 This demonstrates that the isolate successfully offloaded the work from the UI thread, reducing lag and improving app responsiveness.
 
+---
+
+## Third:
+
+### 📉 Before Optimization
+
+In the initial profiling analysis using Flutter DevTools, we observed occasional Jank frames occurring every time the app fetched the authentication token. Each call to `SharedPreferences.getInstance()` during `AuthService.getIdToken()` incurred disk I/O, which showed up as spikes on the raster thread (exceeding the 16 ms frame budget).
+
+![image](https://github.com/user-attachments/assets/7db2e28c-1f4f-48df-80b9-ab069dfce00f)
+
+As shown above, the raster thread peaked around **13 ms** when the token was read from disk, causing a dropped frame and momentary UI stutter.
+
+---
+
+### 🧩 Applied Micro-Optimization: Singleton Token Caching
+
+To eliminate this source of jank, we:
+
+1. **Converted** `AuthService` into a singleton and added a private `String? _token` field.  
+2. **Initialized** that singleton once at app startup (`await AuthService.instance.init()`), loading the token from SharedPreferences a single time.  
+3. **Stored** the token in the singleton’s `_token` field whenever we performed login.  
+4. **Modified** `getIdToken([forceRefresh])` to return the in-memory `_token` immediately (unless a refresh is explicitly requested), avoiding repeated disk reads.
+
+This ensures that subsequent calls to retrieve the token are served directly from RAM in under **1 ms**, rather than triggering SharedPreferences I/O.
+
+---
+
+### 📈 After Optimization
+
+After implementing the singleton-caching strategy, we re-ran the performance profiler. The raster thread now stays well below the 16 ms threshold, with no Jank frames when reading the token—showing virtually no delay in the authentication flow.
+
+![image](https://github.com/user-attachments/assets/08792205-5874-422c-b1e4-7a502700803f)
+
+This demonstrates that caching the token in memory successfully removed the disk I/O bottleneck, resulting in a noticeably smoother and more responsive login experience.
+
 
