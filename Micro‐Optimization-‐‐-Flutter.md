@@ -38,11 +38,11 @@ This demonstrates that the isolate successfully offloaded the work from the UI t
 
 ### 📉 Before Optimization
 
-In the initial profiling analysis using Flutter DevTools, we noticed ...
+In the initial performance profiling using Flutter DevTools, we observed multiple Jank frames during the execution of the feature. The UI thread was overutilized, especially during asynchronous data handling and widget rebuilding, causing noticeable frame drops and sluggish user experience.
 
 <img width="442" alt="image" src="https://github.com/user-attachments/assets/f4b8c48c-f94c-4da1-af66-8867728826ad" />
 
-As shown in the image above, ...
+As shown in the image above, maybe because of the entire widget is rebuilt each time a marker is selected and if the number of ATMs is high, or if the setState function is wrapping more logic than necessary, it can slow down the interface, creating a bad performanced. Also having a lot of high values close to 8ms.
 
 ---
 
@@ -61,18 +61,18 @@ To resolve the performance issue and improve responsiveness, we applied the foll
 <img width="400" alt="Captura de pantalla 2025-05-23 a la(s) 10 33 58 p m" src="https://github.com/user-attachments/assets/23d26818-1552-4df5-a3a8-a798c970d657" />
 
 
-You increase performance, especially when the map has many markers or they are selected repeatedly.
+We increase performance, especially when the map has many markers or they are selected repeatedly.
 
 ---
 
 ### 📈 After Optimization
 
-After implementing the isolate optimization, we re-ran the Flutter performance profiler. The raster thread stayed consistently below the 16ms threshold. No Jank frames were detected.
+After implementing the isolate optimization, we re-ran the Flutter performance profiler. The execution was significantly smoother, with stable frame times across both UI and raster threads.
 
 <img width="442" alt="image" src="https://github.com/user-attachments/assets/dd78338b-56ca-4a1d-831f-f1286b512c23" />
 
 
-This demonstrates that the isolate successfully offloaded the work from the UI thread, reducing lag and improving app responsiveness.
+This demonstrates that the isolate successfully offloaded the work from the UI thread, reducing the values ​​almost by half.
 
 ---
 
