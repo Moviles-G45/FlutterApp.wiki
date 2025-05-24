@@ -145,7 +145,8 @@ The breakdown of allocation methods (malloc, calloc, realloc) showed:
 
  * A sharp drop in realloc usage, which typically indicates fewer unnecessary memory resizing operations.
  * calloc and posix_memalign usage remained minimal and stable.
-
+# Flutter:
+[Micro-Optimization -- Flutter](https://github.com/Moviles-G45/FlutterApp/wiki/Micro%E2%80%90Optimization-%E2%80%90%E2%80%90-Flutter)
 ## 📈 Business Questions (BQs)
 
 | Member | Business Question | 
