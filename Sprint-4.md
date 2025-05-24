@@ -297,4 +297,4 @@ The breakdown of allocation methods (malloc, calloc, realloc) showed:
 
 - **Drive con cada video**: [link](https://drive.google.com/drive/folders/154VRkqj3PWEDgzGFU_fNeehHt7M7hJL5)
 
-- youtube [link](https://youtu.be/O9OPzFs3Phw)
+- **Youtube video**: [link](https://youtu.be/O9OPzFs3Phw)
