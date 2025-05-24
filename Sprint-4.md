@@ -290,3 +290,9 @@ The breakdown of allocation methods (malloc, calloc, realloc) showed:
 | 12 | What is the age distribution of our app users?                                                                   | Julian           | Sprint 3 |
 | 13 | What percentage of monthly income is being allocated to each spending category (WANTS, NEEDS, SAVINGS) for each user in the current year? | Gabriela         | Sprint 4 |
 | 14  | What is the most prevalent budget percentage combination of Wants, Needs, and Savings utilized by users in the current month?                                      | Juanda Obando    | Sprint 4 |
+
+## 🎥 Ethics Reflection Video
+
+- **Drive con cada video**: [link](https://drive.google.com/drive/folders/154VRkqj3PWEDgzGFU_fNeehHt7M7hJL5)
+
+- youtube [link](https://youtu.be/9VXyTjh0jwA)
