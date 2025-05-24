@@ -296,6 +296,6 @@ The breakdown of allocation methods (malloc, calloc, realloc) showed:
 
 ## 🎥 Ethics Reflection Video
 
-- **Drive con cada video**: [link](https://drive.google.com/drive/folders/154VRkqj3PWEDgzGFU_fNeehHt7M7hJL5)
+- **Drive with each video**: [link](https://drive.google.com/drive/folders/154VRkqj3PWEDgzGFU_fNeehHt7M7hJL5)
 
 - **Youtube video**: [link](https://youtu.be/O9OPzFs3Phw)
