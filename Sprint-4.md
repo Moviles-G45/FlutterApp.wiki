@@ -291,7 +291,8 @@ The breakdown of allocation methods (malloc, calloc, realloc) showed:
 | 13 | What percentage of monthly income is being allocated to each spending category (WANTS, NEEDS, SAVINGS) for each user in the current year? | Gabriela         | Sprint 4 |
 | 14  | Which are the most prevalent budget percentage combination of Wants, Needs, and Savings utilized by users in the current month?                                      | Juanda Obando    | Sprint 4 |
 | 15  |What is the average percentage that users adjust for the "needs" budget in the last month?                                     | Juan Castillo   | Sprint 4 |
-| 16 | What is the average spending distribution across category types (e.g., Needs, Wants, Savings) for users with an active budget compared to users without one, during a specific period? | Julian Escobar | Sprint 4
+| 16 | What is the average spending distribution across category types (e.g., Needs, Wants, Savings) for users with an active budget compared to users without one, during a specific period? | Julian Escobar | Sprint 4 |
+| 17 | What is the trend in average monthly net balance (income - expenses) for users, segmented by their tenure in the application (e.g., 0-3 months, 4-6 months, 7-12 months, +12 months) and observed over different months? | Santiago Paez | Sprint 4 |
 
 
 ## 🎥 Ethics Reflection Video
