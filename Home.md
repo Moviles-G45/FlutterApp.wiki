@@ -14,7 +14,7 @@ Hello! This is the dedicated space for documenting and collaborating on our **Mo
 
 ---
 
-## 🏁 **First Sprint**  
+## **First Sprint**  
 In Sprint 1, we focused on user research and validation using Design Thinking methodologies. The main goal was to define the problem space and gather insights from potential users to refine our app idea.  
 
 ### 🔗 [**Microsprint 2: User Research & Interviews**](https://github.com/gaviotica911/moviles-grupo-45/wiki/MS2)  
@@ -24,7 +24,7 @@ In Sprint 1, we focused on user research and validation using Design Thinking me
 
 ---
 
-## 🏁 **Second Sprint**  
+## **Second Sprint**  
 In Sprint 2, our focus shifted to developing the initial version of the application—creating mockups, refining designs, and building core features.  
 
 ### 🔗 [**Microsprint 6: Mockups**](https://github.com/Moviles-G45/FlutterApp/wiki/MS6)  
@@ -33,7 +33,12 @@ In Sprint 2, our focus shifted to developing the initial version of the applicat
 
 ---
 
-## 🏁 **Third Sprint**  
+## **Third Sprint**  
 In Sprint 3, we focused on enabling **eventual connectivity**, **local data storage**, **caching**, and **multithreading** to ensure the app works smoothly both online and offline.  
 
 ### 🔗 [**Sprint 3: Eventual Connectivity & Local Data**](https://github.com/Moviles-G45/FlutterApp/wiki/Sprint-3)  
+
+## **Fourth Sprint**
+In Sprint 4, we gathered all the things learned across the semester, and implemented new views and features for making our app more complete than ever.
+
+### 🔗 [**Sprint 4: The final app**](https://github.com/Moviles-G45/FlutterApp/wiki/Sprint-4)  
