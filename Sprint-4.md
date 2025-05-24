@@ -70,6 +70,61 @@ Users can view a detailed breakdown of expenses sorted by category. This view no
 
 #### 1.3 🎯 Budget Achievement Notifications
 To help users stay motivated in their saving journey, the app features notifications when the user reaches 25%, 50%, 75%, and 100% of their budgeted savings for the month. These notifications serve as progress markers, encouraging consistent saving habits. Users can customize the notifications or disable them if desired. This functionality ensures that users are constantly aware of their financial progress, promoting accountability and commitment to their savings goals.
+-----
+Here's a detailed explanation in English for your project wiki, organized by sprint and functionality:
+
+---
+
+## 🧩 Sprint 2 – Delivered Functionalities
+
+### 🚨 ATM Proximity Notification
+
+We implemented a location-based notification system that detects when a user is near an ATM or a shopping mall. This feature leverages GPS and geofencing capabilities to trigger real-time alerts, prompting users to withdraw or manage money conveniently when they're in proximity to relevant financial services. This functionality helps support better decision-making in physical financial planning moments.
+
+### ⏰ Weekend Spending Reminder Notification
+
+A contextual notification is sent on weekends to remind users to review their spending. The reminder is triggered every Saturday morning and encourages users to check if their expenses are within budget before weekend leisure spending begins. This promotes better financial awareness and reinforces budgeting habits during typically high-spending periods.
+
+![image](https://github.com/user-attachments/assets/79789b3f-a497-4e1b-91e2-416e924e1f7d)
+
+
+### 🏠 Home Screen and Core Features
+
+The `HomeScreen` aggregates key financial insights and tools:
+
+* **BalanceCard**: Displays the current available balance.
+* **ExpensesCard**: Shows total expenses and breakdown by date or category.
+* **TransactionFilterBar**: Allows users to filter transactions by:
+  * Date (Today, Week, Month)
+* **TransactionList**: Dynamically updates to reflect filter selections, showing detailed transactions.
+* **Offline banner**: Displays an offline message without disrupting the layout if there's no internet.
+
+These components are modular and interact seamlessly through the MVVM architecture, enabling responsive and scalable UI updates.
+
+---
+
+## 🧩 Sprint 3 – Delivered Functionalities
+
+### 💾 Home Screen Caching
+
+To ensure functionality when offline, we implemented a caching strategy for the `HomeScreen`. All key financial data—such as balance, recent transactions, and expense summaries—is stored locally using `SharedPreferences`. This means users can:
+
+* View data even without an internet connection
+* Avoid redundant API calls and reduce backend load
+* Experience faster app launch and smoother interaction
+
+### 🧵 Isolate-Based Budget Processing
+
+To improve performance, especially on low-end devices, we offloaded intensive budget validation and API communication to **isolates**. This keeps the UI thread responsive while:
+
+* Checking that budget allocations (Needs/Wants/Savings) sum to 100%
+* Sending/receiving budget data to/from the backend
+
+This micro-optimization helps avoid frame drops and ANR (App Not Responding) issues by parallelizing heavy operations outside the main thread.
+
+---
+
+Let me know if you'd like this content exported as a Markdown file or added to your GitHub Wiki directly.
 
 ### 2. 🖥️ Views
 
