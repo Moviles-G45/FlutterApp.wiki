@@ -46,7 +46,7 @@ As shown in the image above, maybe because of the entire widget is rebuilt each 
 
 ---
 
-### 🧩 Applied Micro-Optimization: `Isolate` for API Calls
+### 🧩 Applied Micro-Optimization: centralized selectedAtm as an object and reduce the scope of setState
 
 To resolve the performance issue and improve responsiveness, we applied the following micro-optimization strategy:
 
