@@ -279,3 +279,8 @@ The breakdown of allocation methods (malloc, calloc, realloc) showed:
 | 13 | What percentage of monthly income is being allocated to each spending category (WANTS, NEEDS, SAVINGS) for each user in the current year? | Gabriela         | Sprint 4 |
 | 14 | "What is the most prevalent budget percentage combination of Wants, Needs, and Savings utilized by users in the current month?"                                                                 | Juan Obando      | Sprint 4 |
 
+## 🎥 Ethics Reflection Video
+
+- **Link to Video**: [link](https://drive.google.com/drive/folders/1N0nr_5a574RpV9NjlbCvzwgMQwWOmxWw?usp=sharing)
+
+- youtube [link](https://youtu.be/9VXyTjh0jwA)
