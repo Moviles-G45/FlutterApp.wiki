@@ -151,7 +151,7 @@ The breakdown of allocation methods (malloc, calloc, realloc) showed:
 | Member | Business Question | 
 |:-------|:------------------|
 | Gabriela | "What percentage of monthly income is being allocated to each spending category (WANTS, NEEDS, SAVINGS) for each user in the current year?"| 
-| Juanda Obando | *(Pending)* | Sprint 2 |
+| Juanda Obando | *What budget percentaje combination of (WANTS, NEEDS, SAVINGS) is the most used by the users in the current month.* | Sprint 2 |
 | Juanda Castillo | *(Pending)* | 
 | Santiago | *(Pending)* | 
 | Miguel | *(Pending)* | 
