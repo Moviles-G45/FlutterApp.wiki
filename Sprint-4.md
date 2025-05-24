@@ -204,7 +204,9 @@ The budget data is stored locally using **SharedPreferences** to provide offline
     - On startup or when accessing the Budget View, the app checks **connectivity**.
     - If offline, it loads the **last saved budget** from **SharedPreferences**.
 
-### 📈 Micro-Optimizations - Kotlin
+
+## 📈 Micro-optimizations 
+###  Kotlin
 **1. Avoid Creating Unnecessary Objects**
 Every time a new object is instantiated, it consumes memory and increases pressure on the garbage collector. This can degrade performance, especially in loops or high-frequency operations. Micro-optimization involves avoiding redundant or short-lived object creation.
  
@@ -270,8 +272,10 @@ The breakdown of allocation methods (malloc, calloc, realloc) showed:
 
  * A sharp drop in realloc usage, which typically indicates fewer unnecessary memory resizing operations.
  * calloc and posix_memalign usage remained minimal and stable.
-# Flutter:
+
+### Flutter:
 [Micro-Optimization -- Flutter](https://github.com/Moviles-G45/FlutterApp/wiki/Micro%E2%80%90Optimization-%E2%80%90%E2%80%90-Flutter)
+
 ## 📈 Business Questions (BQs)
 
 | #  | Business Question                                                                                                 | Persona          | Sprint   |
