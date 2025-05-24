@@ -68,10 +68,19 @@ Users can view a detailed breakdown of expenses sorted by category. This view no
 
 <img src="https://github.com/user-attachments/assets/1185f3ba-64a9-43e8-974d-7b432da03112" width="300">
 
-#### 1.3 🎯 Budget Achievement Notifications
-To help users stay motivated in their saving journey, the app features notifications when the user reaches 25%, 50%, 75%, and 100% of their budgeted savings for the month. These notifications serve as progress markers, encouraging consistent saving habits. Users can customize the notifications or disable them if desired. This functionality ensures that users are constantly aware of their financial progress, promoting accountability and commitment to their savings goals.
------
-Here's a detailed explanation in English for your project wiki, organized by sprint and functionality:
+#### 1.3 📝 Modify Monthly Budget
+This feature allows users to set or update their monthly budget allocation across the three main spending categories: Needs, Wants, and Savings.
+
+🔧 Functional Workflow:
+Input Sliders: Users interact with three sliders to define the percentage allocation for each category. The system ensures the total always equals 100%.
+
+Validation:
+
+Real-time validation checks that the sum of Needs + Wants + Savings = 100%.
+
+If the sum is incorrect, a warning message is displayed and the "Save" button is disabled.
+
+![image](https://github.com/user-attachments/assets/52aa05f2-5580-441d-891e-9fa70d7937c9)
 
 ---
 
@@ -80,6 +89,8 @@ Here's a detailed explanation in English for your project wiki, organized by spr
 ### 🚨 ATM Proximity Notification
 
 We implemented a location-based notification system that detects when a user is near an ATM or a shopping mall. This feature leverages GPS and geofencing capabilities to trigger real-time alerts, prompting users to withdraw or manage money conveniently when they're in proximity to relevant financial services. This functionality helps support better decision-making in physical financial planning moments.
+![image](https://github.com/user-attachments/assets/f34bc62c-52c0-443a-b7ea-6873f7c18683)
+
 
 ### ⏰ Weekend Spending Reminder Notification
 
@@ -100,6 +111,7 @@ The `HomeScreen` aggregates key financial insights and tools:
 * **Offline banner**: Displays an offline message without disrupting the layout if there's no internet.
 
 These components are modular and interact seamlessly through the MVVM architecture, enabling responsive and scalable UI updates.
+![image](https://github.com/user-attachments/assets/2ca53f83-d787-4ef4-b195-5423d57ea1d1)
 
 ---
 
@@ -277,10 +289,3 @@ The breakdown of allocation methods (malloc, calloc, realloc) showed:
 | 11 | Which are the categories of type ‘wants’ in which the users spend the most?                                      | Miguel           | Sprint 3 |
 | 12 | What is the age distribution of our app users?                                                                   | Julian           | Sprint 3 |
 | 13 | What percentage of monthly income is being allocated to each spending category (WANTS, NEEDS, SAVINGS) for each user in the current year? | Gabriela         | Sprint 4 |
-| 14 | "What is the most prevalent budget percentage combination of Wants, Needs, and Savings utilized by users in the current month?"                                                                 | Juan Obando      | Sprint 4 |
-
-## 🎥 Ethics Reflection Video
-
-- **Link to Video**: [link](https://drive.google.com/drive/folders/1N0nr_5a574RpV9NjlbCvzwgMQwWOmxWw?usp=sharing)
-
-- youtube [link](https://youtu.be/9VXyTjh0jwA)
