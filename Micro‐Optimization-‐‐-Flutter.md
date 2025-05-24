@@ -69,7 +69,8 @@ You increase performance, especially when the map has many markers or they are s
 
 After implementing the isolate optimization, we re-ran the Flutter performance profiler. The raster thread stayed consistently below the 16ms threshold. No Jank frames were detected.
 
-<img width="442" alt="image" src="https://github.com/user-attachments/assets/b216d4a4-48ab-49c3-bd60-73cf64501ffb" />
+<img width="442" alt="image" src="https://github.com/user-attachments/assets/dd78338b-56ca-4a1d-831f-f1286b512c23" />
+
 
 This demonstrates that the isolate successfully offloaded the work from the UI thread, reducing lag and improving app responsiveness.
 
