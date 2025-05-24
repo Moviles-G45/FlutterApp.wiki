@@ -207,13 +207,18 @@ The breakdown of allocation methods (malloc, calloc, realloc) showed:
 [Micro-Optimization -- Flutter](https://github.com/Moviles-G45/FlutterApp/wiki/Micro%E2%80%90Optimization-%E2%80%90%E2%80%90-Flutter)
 ## 📈 Business Questions (BQs)
 
-| Member | Business Question | 
-|:-------|:------------------|
-| Gabriela | "What percentage of monthly income is being allocated to each spending category (WANTS, NEEDS, SAVINGS) for each user in the current year?"| 
-| Juanda Obando | "What is the most prevalent budget percentage combination of Wants, Needs, and Savings utilized by users in the current month?"| Sprint 2 |
-| Juanda Castillo | *(Pending)* | 
-| Santiago | *(Pending)* | 
-| Miguel | *(Pending)* | 
-| Julian | *(Pending)* | 
-
-
+| #  | Business Question                                                                                                 | Persona          | Sprint   |
+|----|-------------------------------------------------------------------------------------------------------------------|------------------|----------|
+| 1  | How many consecutive months has the user successfully stayed within their monthly spending limit in the current year? | Gabriela         | Sprint 2 |
+| 2  | Which expense categories has the user exceeded their allocated budget for this month, and by what percentage?    | Juanda Obando    | Sprint 2 |
+| 3  | Which are the categories of type ‘needs’ in which the users spend the most?                                      | Juanda Castillo  | Sprint 2 |
+| 4  | What are the months in which the users spend the most?                                                           | Santiago         | Sprint 2 |
+| 5  | How many consecutive months has the user successfully stayed within a fixed monthly spending limit?              | Miguel           | Sprint 2 |
+| 6  | How many days have passed since the last record of expenses of a user?                                           | Julian           | Sprint 2 |
+| 7  | How much has the user contributed to a saving goal this month?                                                   | Gabriela         | Sprint 3 |
+| 8  | Which are the categories of type needs in which the users spend the most?                                        | Juanda Obando    | Sprint 3 |
+| 9  | How many users have an average daily expenditure between <50, 50 - 150, >150?                                    | Juanda Castillo  | Sprint 3 |
+| 10 | Which are the categories of type ‘savings’ in which the users spend the most?                                    | Santiago         | Sprint 3 |
+| 11 | Which are the categories of type ‘wants’ in which the users spend the most?                                      | Miguel           | Sprint 3 |
+| 12 | What is the age distribution of our app users?                                                                   | Julian           | Sprint 3 |
+| 13 | What percentage of monthly income is being allocated to each spending category (WANTS, NEEDS, SAVINGS) for each user in the current year? | Gabriela         | Sprint 4 |
