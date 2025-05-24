@@ -34,15 +34,15 @@ Detects weekend nights (Friday–Saturday after 8 PM) and sends a notification a
 | Member | Business Question | Sprint |
 |:-------|:------------------|:-------|
 | Gabriela | How many consecutive months has the user successfully stayed within their monthly spending limit? | Sprint 2 |
-| Juanda Obando | *(Pending)* | Sprint 2 |
+| Juanda Obando | Which expense categories has the user exceeded their allocated budget for this month, and by what percentage? | Sprint 2 |
 | Juanda Castillo | Which are the categories of type ‘needs’ in which the users spend the most? | Sprint 2 |
-| Santiago | *(Pending)* | Sprint 2 |
+| Santiago | What are the months in which the users spend the most? | Sprint 2 |
 | Miguel | How many consecutive months has the user successfully stayed within a fixed monthly spending limit? | Sprint 2 |
 | Julian | How many days have passed since the last record of expenses of a user? | Sprint 2 |
 | Gabriela | How much has the user contributed to a saving goal this month? | Sprint 3 |
-| Juanda Obando | Which expense categories has the user exceeded their allocated budget for this month, and by what percentage? | Sprint 3 |
-| Juanda Castillo | *(Pending)* | Sprint 3 |
-| Santiago | *(Pending)* | Sprint 3 |
+| Juanda Obando | Which are the categories of type needs in which the users spend the most? | Sprint 3 |
+| Juanda Castillo | How many users have an average daily expenditure between <50, 50 - 150, >150? | Sprint 3 |
+| Santiago | Which are the categories of type ‘savings’ in which the users spend the most? | Sprint 3 |
 | Miguel | Which are the categories of type ‘wants’ in which the users spend the most? | Sprint 3 |
 | Julian | What are the months in which the users spend the most? | Sprint 3 |
 
